@@ -2,12 +2,13 @@
 
 - **Author:** Linh V. H. Le (`Unaffiliated, USA`, ORCID `0009-0009-4743-5806`)
 - **Repository:** <https://github.com/linh-math-proofs/optimal-palette-and-polylog-rainbow-spanning-universality>
+- **Zenodo DOI:** <https://doi.org/10.5281/zenodo.25432479>
 - **Canonical files:** [`RESEARCH_NOTE.pdf`](RESEARCH_NOTE.pdf) · [`RESEARCH_NOTE.tex`](RESEARCH_NOTE.tex) · [`CITATION.cff`](CITATION.cff)
 
 ---
 ## Abstract
 
-For fixed integers $k \ge 3$ and $\Delta \ge 1$ and reals $\lambda > 0$ and $\varepsilon > 0$, let $G \sim G^{(k)}(n, p(n))$ be the binomial random $k$-uniform hypergraph with $p(n) \ge \min(1, n^{-1/\lambda + \varepsilon})$, endowed with independent uniform edge labels $U_e \in [0, 1]$ inducing uniform $Q$-colourings $\chi_Q(e) = \lceil Q U_e \rceil$. We prove that asymptotically almost surely, simultaneously for every $n$-vertex $k$-graph $H$ with maximum degree at most $\Delta$ and $1$-density at most $\lambda$ and every integer $Q \ge \max(1, e(H))$, $(G, \chi_Q)$ contains a rainbow spanning copy of $H$, reaching the exact zero-surplus palette $Q = e(H)$. We also establish spanning transversal universality for independent collections $(G_1, \dots, G_Q)$ at the optimal density $Q^{-1} n^{-1/\lambda + o(1)}$ and stretched-exponential induced-host pattern universality up to $Q \le \exp(n^{14\delta_0})$, matched by Harris-inequality converses. The self-contained proof combines a component-localized single-log cover-probability inequality, dual vertex-and-colour layered-gadget pre-embedding, and a product swap-bijection Lov\'asz Local Lemma.
+For fixed integers $k \ge 3$ and $\Delta \ge 1$ and reals $\lambda > 0$ and $\varepsilon > 0$, let $G \sim G^{(k)}(n, p(n))$ be the binomial random $k$-uniform hypergraph with $p(n) \ge \min(1, n^{-1/\lambda + \varepsilon})$, endowed with independent uniform edge labels $U_e \in [0, 1]$ inducing uniform $Q$-colourings $\chi_Q(e) = \lceil Q U_e \rceil$. We prove that asymptotically almost surely, simultaneously for every $n$-vertex $k$-graph $H$ with maximum degree at most $\Delta$ and $1$-density at most $\lambda$ and every integer $Q \ge \max(1, e(H))$, $(G, \chi_Q)$ contains a rainbow spanning copy of $H$, reaching the exact zero-surplus palette $Q = e(H)$. We also establish spanning transversal universality for independent collections $(G_1, \dots, G_Q)$ at the optimal density $Q^{-1} n^{-1/\lambda + o(1)}$. The self-contained proof combines a component-localized single-log cover-probability inequality, dual vertex-and-colour layered-gadget pre-embedding, and a product swap-bijection Lov\'asz Local Lemma.
 
 \setcounter{tocdepth}{1}
 
@@ -15,7 +16,7 @@ For fixed integers $k \ge 3$ and $\Delta \ge 1$ and reals $\lambda > 0$ and $\va
 
 A central question in probabilistic combinatorics asks when a sparse binomial random $k$-uniform hypergraph $G \sim G^{(k)}(n, p)$ on $[n]$ is simultaneously spanning universal for all $n$-vertex bounded-degree $k$-graphs of bounded $1$-density, and whether every spanning embedding can be realized as a rainbow copy under a random edge-colouring or as a transversal copy across a collection of independent random hypergraphs. For bounded-degree $k$-graphs ($k \ge 3$), Parczyk and Person~\cite{ParczykPerson2016} established uncoloured spanning universality at $p = C(\ln n / n)^{1/\Delta}$; for graphs ($k = 2$), Ferber, Nenadov, and Peter~\cite{FerberNenadovPeter2016} initiated simultaneous rainbow spanning universality, while Joos and Kim~\cite{JoosKim2020} sparked extensive work on rainbow transversals in graph collections. Recently, Campos, Morris, Morris, and Riordan~\cite{CMMR2026} developed a container-based pre-embedding framework and conjectured (Conjecture~5.1) that $p \ge n^{-1/\lambda + \varepsilon}$ suffices for spanning $1$-density universality in $G(n, p)$. In the hypergraph setting $k \ge 3$, our companion paper~\cite{Le2026Hypergraph} resolved spanning $1$-density universality at $p(n) \ge \min(1, n^{-1/\lambda + \varepsilon})$ (Corollary~1.2) and proved simultaneous rainbow spanning universality whenever the palette size satisfies the linear bound $Q \ge 32\Delta 11^{2k} \max(1, e(H))$ (Theorem~1.1).
 
-That multiplicative palette surplus $32\Delta 11^{2k}$ is far from the obvious information-theoretic lower bound $Q \ge e(H)$, and leaves open both the exact zero-surplus boundary $Q = e(H)$ and the transversal model in which each colour class is an independent random hypergraph $G_c \sim G^{(k)}(n, p_c)$. In this paper we close both gaps at the same $1$-density threshold $p \ge n^{-1/\lambda + \varepsilon}$. First, Theorem~(thm:rainbow) lowers the palette floor to the exact theoretical minimum $Q \ge \max(1, e(H))$ simultaneously for every $H$ with $\Delta(H) \le \Delta$ and $m_1(H) \le \lambda$, while also providing a single $Q$-independent copy at sublinear surplus and full pattern realization for sparse and half-active hypergraphs. Second, Theorem~(thm:transversal) establishes exact-size spanning transversal universality across independent collections $(G_1, \dots, G_Q)$ at the sharp threshold $p_0 = Q^{-1} n^{-1/\lambda + o(1)}$, together with stretched-exponential induced-host colour-pattern universality matched by Harris-inequality converses. The exposition is completely self-contained, including a first-principles proof of a component-localized single-log cover-probability inequality (Theorem~(thm:cover)).
+That multiplicative palette surplus $32\Delta 11^{2k}$ is far from the obvious information-theoretic lower bound $Q \ge e(H)$, and leaves open both the exact zero-surplus boundary $Q = e(H)$ and the transversal model in which each colour class is an independent random hypergraph $G_c \sim G^{(k)}(n, p_c)$. In this paper we close both gaps at the same $1$-density threshold $p \ge n^{-1/\lambda + \varepsilon}$. First, Theorem~(thm:rainbow) lowers the palette floor to the exact theoretical minimum $Q \ge \max(1, e(H))$ simultaneously for every $H$ with $\Delta(H) \le \Delta$ and $m_1(H) \le \lambda$, while also providing a single $Q$-independent copy at sublinear surplus and full pattern realization for sparse and half-active hypergraphs. Second, Theorem~(thm:transversal) establishes exact-size spanning transversal universality across independent collections $(G_1, \dots, G_Q)$ at the sharp threshold $p_0 = Q^{-1} n^{-1/\lambda + o(1)}$. The exposition is completely self-contained, including a first-principles proof of a component-localized single-log cover-probability inequality (Theorem~(thm:cover)).
 
 ### Setup and Main Theorems
 
@@ -32,13 +33,13 @@ Define the finite family of bounded-degree, bounded-$1$-density $k$-graphs on $[
 \]
 Every $n$-vertex $k$-graph $H$ with $\Delta(H) \le \Delta$ and $m_1(H) \le \lambda$ is isomorphic to a member of $\cU_n^{(k)}(\Delta, \lambda)$.
 
-Assign each potential hyperedge $e \in \binom{[n]}{k}$ an independent uniform label $U_e \sim \Unif([0, 1])$ (independent of $G \sim G^{(k)}(n, p)$), and for every integer $Q \ge 1$ define the coupled uniformly random $Q$-colouring
+Assign each potential hyperedge $e \in \binom{[n]}{k}$ an independent uniform label $U_e \sim \Unif([0, 1])$ (independent of $G \sim G^{(k)}(n, p)$), writing $\mathbf{U} := (U_e)_{e \in \binom{[n]}{k}}$, and for every integer $Q \ge 1$ define the coupled uniformly random $Q$-colouring
 \begin{equation}
   \chi_Q(e) \;:=\; \lceil Q U_e \rceil \in [Q] \qquad (\text{with } \lceil 0 \rceil := 1).
 \end{equation}
 Given an edge colouring $\chi : E(G) \to [Q]$, we say that $(G, \chi)$ contains a *rainbow (spanning) copy* of $H$ if there is an injection (bijection when $v(H) = |V(G)|$) $\phi : V(H) \hookrightarrow V(G)$ such that $\phi(e) \in E(G)$ for all $e \in E(H)$ and $\chi(\phi(e_1)) \neq \chi(\phi(e_2))$ for all distinct $e_1, e_2 \in E(H)$. Similarly, $(G, \chi)$ *realizes a colour-pattern* $\pi : E(H) \to [Q]$ if there exists such a $\phi$ with $\chi(\phi(e)) = \pi(e)$ for all $e \in E(H)$.
 
-For a collection $\cG = (G_1, \dots, G_Q)$ of $k$-graphs on $V(G)$ and a map $\pi : E(H) \to [Q]$, we say that $\cG$ contains a *$\pi$-patterned (spanning) copy* of $H$ if there is an injection (bijection when $v(H) = |V(G)|$) $\phi : V(H) \hookrightarrow V(G)$ with $\phi(e) \in E(G_{\pi(e)})$ for all $e \in E(H)$. When $\pi : E(H) \hookrightarrow [Q]$ is injective, such a copy is a *(spanning) transversal copy* of $H$.
+For a collection $\cG = (G_1, \dots, G_Q)$ of $k$-graphs on $V(G)$, we say that $\cG$ contains a *(spanning) transversal copy* of $H$ if there exist an injection (bijection when $v(H) = |V(G)|$) $\phi : V(H) \hookrightarrow V(G)$ and an injection $\pi : E(H) \hookrightarrow [Q]$ such that $\phi(e) \in E(G_{\pi(e)})$ for all $e \in E(H)$.
 
 To state the $Q$-independent separation clause of Theorem~(thm:rainbow), define for any integer $n \ge 1$, real $\delta > 0$, and $k$-graph $H$ the sublinear-surplus palette floor
 \begin{equation}
@@ -54,7 +55,7 @@ Fix integers $k \ge 3$ and $\Delta \ge 1$ (in particular $\Delta \ge 2$), and re
 \[
   \delta_0(\lambda, \varepsilon) \;:=\; \frac{1}{20}\min\!\left(\varepsilon,\; \frac{1}{2\lambda},\; \frac{1}{2}\right) > 0.
 \]
-Let $G \sim G^{(k)}(n, p(n))$ with $p(n) \ge \min\bigl(1, n^{-1/\lambda + \varepsilon}\bigr)$, and assign each $e \in \binom{[n]}{k}$ (independently of $G$) an independent uniform label $U_e \sim \Unif([0, 1])$, inducing $\chi_Q$ as in~(eq:coupled-colouring). Then for all sufficiently large $n \ge n_*(k, \Delta, \lambda, \varepsilon)$, with probability at least $1 - \exp\bigl(-\frac{1}{5} n^{8\delta_0}\bigr)$ (and hence a.a.s.), simultaneously for every $H \in \cU_n^{(k)}(\Delta, \lambda)$:
+Let $G \sim G^{(k)}(n, p(n))$ with $p(n) \ge \min\bigl(1, n^{-1/\lambda + \varepsilon}\bigr)$, and assign each $e \in \binom{[n]}{k}$ (independently of $G$) an independent uniform label $U_e \sim \Unif([0, 1])$, writing $\mathbf{U} := (U_e)_{e \in \binom{[n]}{k}}$ and inducing $\chi_Q$ as in~(eq:coupled-colouring). Then for all sufficiently large $n \ge n_*(k, \Delta, \lambda, \varepsilon)$, with probability at least $1 - \exp\bigl(-\frac{1}{5} n^{8\delta_0}\bigr)$ (and hence a.a.s.), simultaneously for every $H \in \cU_n^{(k)}(\Delta, \lambda)$:
 
   
 - *(Exact zero-surplus palette)* Simultaneously for every integer $Q \ge \max\bigl(1, e(H)\bigr)$---in particular at the exact theoretical minimum palette $Q = e(H)$ for every $H$ with $e(H) \ge 1$, including $e(H) = \Theta(n)$---the coloured hypergraph $(G, \chi_Q)$ contains a $\chi_Q$-rainbow spanning copy $\phi_{H, Q}(H) \subseteq G$.
@@ -68,80 +69,68 @@ Let $G \sim G^{(k)}(n, p(n))$ with $p(n) \ge \min\bigl(1, n^{-1/\lambda + \varep
 Moreover, setting $\varepsilon_1 := \min(\varepsilon, 1/\lambda)$, for any fixed $\eta \in (0, \varepsilon_1)$ ($\eta_0 := \min(\eta, 1)$) and all $n \ge n_{\mathrm{pres}}(k, \Delta, \eta_0)$, with probability at least $1 - \exp\bigl(-\frac{2}{3k} n^{1 + 2\eta_0/5}\bigr)$, $(G, \mathbf{U})$ simultaneously realizes every map $\pi : E(H) \to [Q]$ under $\chi_Q$ across all $H \in \cU_n^{(k)}(\Delta, \lambda)$ with $|U(H)| \le \frac{n}{2}$ and all $1 \le Q \le n^{\varepsilon_1 - \eta}$, and (when $\eta < \varepsilon_1 / 2$) every bijection $\sigma_0 : E(H) \xrightarrow{\sim} [e(H)]$ with pairwise label separation exceeding $1 / e(H)$ across all $1 \le e(H) \le \min\bigl(\frac{n}{2k}, n^{\varepsilon_1/2 - \eta}\bigr)$.
 
 **Theorem (Transversal Spanning Universality in Random Hypergraph Collections).** 
-Fix integers $k \ge 3$ and $\Delta \ge 1$, and real numbers $\lambda > 0$ and $\varepsilon > 0$. Set $\delta_0 := \delta_0(\lambda, \varepsilon)$ as in Theorem~(thm:rainbow), and let $\cG = (G_1, \dots, G_Q)$ be a collection of $Q = Q(n) \ge 1$ independent binomial random $k$-graphs $G_c \sim G^{(k)}(n, p_c)$ on $[n]$.
+Fix integers $k \ge 3$ and $\Delta \ge 1$, and real numbers $\lambda > 0$ and $\varepsilon > 0$. Set $\delta_0 := \delta_0(\lambda, \varepsilon)$ as in Theorem~(thm:rainbow), and let $\cG = (G_1, \dots, G_Q)$ be a collection of $Q = Q(n) \ge 1$ independent binomial random $k$-graphs $G_c \sim G^{(k)}(n, p_c)$ on $[n]$. If $\min_{c \in [Q]} p_c \ge \min\bigl(1,\, \frac{2}{Q}\,n^{-1/\lambda + \varepsilon}\bigr)$ for $n \ge n_*(k, \Delta, \lambda, \varepsilon)$, then with probability at least $1 - \exp\bigl(-\frac{1}{5} n^{8\delta_0}\bigr)$, simultaneously for every $H \in \cU_n^{(k)}(\Delta, \lambda)$ satisfying $e(H) \le Q$ (including the exact zero-surplus boundary $Q = e(H)$, uniformly across all $Q \ge 1$), $\cG$ contains a spanning transversal copy of $H$.
 
-  
-- *(Exact-size spanning transversal universality)* If $\min_{c \in [Q]} p_c \ge \min\bigl(1,\, \frac{2}{Q}\,n^{-1/\lambda + \varepsilon}\bigr)$ for $n \ge n_*(k, \Delta, \lambda, \varepsilon)$, then with probability at least $1 - \exp\bigl(-\frac{1}{5} n^{8\delta_0}\bigr)$, simultaneously for every $H \in \cU_n^{(k)}(\Delta, \lambda)$ satisfying $e(H) \le Q$ (including the exact zero-surplus boundary $Q = e(H)$, uniformly across all $Q \ge 1$), $\cG$ contains a spanning transversal copy of $H$.
-
-  Conversely, let $F^*$ be any $1$-balanced finite $k$-graph with $v^* := v(F^*) \ge k$, $e^* := e(F^*) \ge 1$, $\Delta(F^*) \le \Delta$, and $\lambda = m_1(F^*) = \frac{e^*}{v^* - 1}$, and set $H_n^* := \lfloor n / v^* \rfloor F^* \sqcup \overline{K}_{n \bmod v^*}$. If $p_1 = \dots = p_Q = p_0$, then for every $n \ge v^*$,
-  \[
-    \PP\bigl(\cG \text{ contains a spanning transversal copy of } H_n^*\bigr) \;\le\; 2 v^*\bigl(n^{1/\lambda}\,Q p_0\bigr)^{e^*},
-  \]
-  which tends to $0$ whenever $Q p_0 = o\bigl(n^{-1/\lambda}\bigr)$, thereby pinning the threshold at $p_0 = Q^{-1} n^{-1/\lambda + o(1)}$.
-  
-- *(Stretched-exponential induced-host pattern universality and Harris ceilings)* Fix $\alpha, \eta \in (0, 1)$, and suppose $\min_{c \in [Q]} p_c \ge \min\bigl(1, n^{-1/\lambda + \varepsilon}\bigr)$ and $1 \le Q \le \lfloor \exp(n^{14\delta_0}) \rfloor$ (in particular, any polynomial $Q = n^C$). For all $n \ge n_{\mathrm{res}}(k, \Delta, \lambda, \varepsilon, \alpha, \eta)$, with probability at least $1 - \exp\bigl(-\frac{1}{k} n^{1 + 16\delta_0}\bigr)$, simultaneously for every vertex subset $U_{\mathrm{host}} \subseteq [n]$ with $|U_{\mathrm{host}}| \ge \alpha n$, every $k$-graph $H$ on at most $(1 - \eta)|U_{\mathrm{host}}|$ vertices with $\Delta(H) \le \Delta$ and $m_1(H) \le \lambda$, and every arbitrary colour-pattern $\pi : E(H) \to [Q]$, the induced collection $\cG[U_{\mathrm{host}}]$ contains a $\pi$-patterned copy of $H$.
-
-  Conversely, let $F^*$ be any $1$-balanced finite $k$-graph as in part~\textup{(a)} and set $p_1 = \dots = p_Q = p$:
-  
-
-    
-- for general $p = p(n)$, the constant pattern $\pi \equiv 1$ on $U_{\mathrm{host}} = [n]$ forces $p \ge n^{-1/\lambda + o(1)}$: taking $m := \lfloor (1 - \eta) n \rfloor$ and $H_m^* := \lfloor m / v^* \rfloor F^* \sqcup \overline{K}_{m \bmod v^*}$, we have $\PP(H_m^* \subseteq G_1) \le \frac{2 v^*}{1 - \eta}\bigl(n^{1/\lambda} p\bigr)^{e^*} \to 0$ whenever $p = o(n^{-1/\lambda})$ (for all $n \ge 2 v^* / (1 - \eta)$);
-    
-- when $p = n^{-1/\lambda + \varepsilon}$ with $0 < \varepsilon < 1/e^*$ and $Q \ge \exp\bigl(3 n^{1 + e^* \varepsilon}\bigr)$, a.a.s.\ some $G_c$ is $F^*$-free, forbidding $\pi \equiv c$ on every $H \supseteq F^*$ (with $v(H) \le (1 - \eta)n$);
-    
-- when $p = n^{-1/\lambda + \varepsilon}$ with $0 < \varepsilon < 1/e^*$, spanning pattern universality fails both after $o(n)$ vertex deletions (already for $\pi \equiv 1$) and on the full host $U_{\mathrm{host}} = [n]$ whenever $Q \ge \exp\bigl(3 (v^*)^2 n^{e^* \varepsilon}\bigr)$, where a.a.s.\ some $G_c$ has no copy of $F^*$ meeting $\{1, \dots, v^*\}$, forbidding $H_n^* \subseteq G_c$.
-  
+Conversely, let $F^*$ be any $1$-balanced finite $k$-graph with $v^* := v(F^*) \ge k$, $e^* := e(F^*) \ge 1$, $\Delta(F^*) \le \Delta$, and $\lambda = m_1(F^*) = \frac{e^*}{v^* - 1}$, and set $H_n^* := \lfloor n / v^* \rfloor F^* \sqcup \overline{K}_{n \bmod v^*}$. If $p_1 = \dots = p_Q = p_0$, then for every $n \ge v^*$,
+\[
+  \PP\bigl(\cG \text{ contains a spanning transversal copy of } H_n^*\bigr) \;\le\; 2 v^*\bigl(n^{1/\lambda}\,Q p_0\bigr)^{e^*},
+\]
+which tends to $0$ whenever $Q p_0 = o\bigl(n^{-1/\lambda}\bigr)$, pinning the threshold at $p_0 = Q^{-1} n^{-1/\lambda + o(1)}$.
 
 ### Conceptual Intuition and Proof Architecture
 
-Two distinct obstructions block standard rainbow-embedding arguments at the exact zero-surplus boundary $Q = e(H)$. First, in the linear-palette proof of our companion paper~\cite{Le2026Hypergraph}, rainbow injectivity is enforced by adding pairwise colour-collision bad events to a vertex-only Lu--Sz\'ekely Local Lemma~\cite{LuSzekely2007}; the resulting neighbourhood sum around a target vertex scales like $2\Delta 11^{2k} e(H) / Q$, which exceeds $1$ as soon as $Q / e(H) < 2\Delta 11^{2k}$. Second, when $H$ is spanning with $m = e(H) = \Theta(n)$ edges and $Q = m$, *every* vertex in $[n]$ and *every* colour in $[Q]$ must be used in the final embedding. In a two-round container argument $G_* = G_1 \sqcup G_2$, a hypothetical small cover $\cC$ of the Round-2 residual rainbow copies can concentrate heavy cover weight on up to $o(n)$ host vertices $X_{\mathrm{vert}}$ and up to $o(m)$ palette colours $X_{\mathrm{col}}$; leaving even one heavy vertex or one heavy colour uncovered in Round~1 destroys any local cover-weight lower bound in Round~2.
+Two distinct obstructions block standard rainbow-embedding arguments at the exact zero-surplus boundary $Q = e(H)$. First, in the linear-palette proof of our companion paper~\cite{Le2026Hypergraph}, rainbow injectivity is enforced by adding pairwise colour-collision bad events to a vertex-only Lu--Sz\'ekely Local Lemma~\cite{LuSzekely2007}; the resulting neighbourhood sum around a target vertex scales like $2\Delta 11^{2k} e(H) / Q$, which exceeds $1$ as soon as $Q / e(H) < 2\Delta 11^{2k}$. Second, when $H$ is spanning with $m = e(H) = \Theta(n)$ edges and $Q = m$, *every* vertex in $[n]$ and *every* colour in $[Q]$ must be used in the final embedding. In a two-round container argument $G_* = G_1 \sqcup G_2$, a hypothetical small cover $\cC$ of the Round-2 residual rainbow copies can concentrate heavy cover weight on up to $o(n)$ host vertices $X_{\mathrm{vert}}$ and up to $o(m)$ palette colours $X_{\mathrm{col}}$; although the target cover-weight lower bound is global, leaving even one heavy vertex in $X_{\mathrm{vert}}$ outside the Round-1 embedded gadget interiors $\phi_0(W_\bullet)$ or one heavy colour in $X_{\mathrm{col}}$ outside the Round-1 embedded edge colours $\chi_Q(\phi_0(E(H[W])))$ violates the per-vertex or per-colour local cover-weight upper bound ($< 1$) required to apply the Round-2 Product Swap-Bijection Lov\'asz Local Lemma in Proposition~(prop:lemmaB).
 
-Setting $\omega := n^{2\delta_0}$, $\delta := \omega^{-1}$, and $\gamma_{\mathrm{res}} := \omega^{-3/4}$, our proof overcomes both barriers via four engines (Figure~(fig:arch)). First, Theorem~(thm:cover) ($C_0 = 4{,}500$) removes the normalized-cover-density ($\delta_{\mathrm{cov}}$) dependence of Campos and Samotij~\cite{CamposSamotij2026} and Campos and Cheng~\cite{CamposCheng2026} and replaces the double-log factor in Theorem~1.6 of Le~\cite{Le2026Hypergraph} by $(\ln N_{\mathrm{cc}})\ln(e r_0)$; we pair it with slot separation (Lemma~(lem:slot-sep)), hybrid domination (Lemma~(lem:hybrid-dom)), and a Product Swap-Bijection LLL (Lemma~(lem:prod-lll)) hard-wiring rainbow injectivity into $\sigma$ with zero collision events. Second, Proposition~(prop:lemmaA) embeds $t$-gadgets in $G_1$ to absorb $X_{\mathrm{vert}} \subseteq \phi_0(W_\bullet)$ and either absorb $X_{\mathrm{col}}$ (exact mode) or land in $(0, \gamma_{\mathrm{res}}]$ (bin mode). Third, Lemma~(lem:prod-lll) yields $\tau_{q_{\mathrm{col}}} \ge \frac{2}{k}\delta n$ or $\frac{2}{k}\delta m$ (Propositions~(prop:lemmaB)--(prop:unpre)), combining with Theorem~(thm:cover) and Lemma~(lem:hybrid-dom) for Theorem~(thm:rainbow). Finally, for Theorem~(thm:transversal), an $S_Q$-coupling on $\widetilde{G} = \bigcup_{c=1}^Q G_c'$ reduces Part~(a) to Theorem~(thm:rainbow)(a), while Part~(b) applies Proposition~(prop:unpre)(a) and Theorem~(thm:cover) directly on $E_0 \times \pi(E(H))$, matched by Harris's inequality~\cite{Harris1960}.
+Setting $\omega := n^{2\delta_0}$, $\delta := \omega^{-1}$, and a reserved label-strip width $\gamma_{\mathrm{res}} := \omega^{-3/4}$, our proof overcomes both barriers via four engines (Figure~(fig:arch)). First, Theorem~(thm:cover) (with constant $C_0 = 4{,}500$) removes the normalized-cover-density ($\delta_{\mathrm{cov}}$) dependence of Campos and Samotij~\cite{CamposSamotij2026} and Campos and Cheng~\cite{CamposCheng2026} and replaces the double-log factor in Theorem~1.6 of Le~\cite{Le2026Hypergraph} by $(\ln N_{\mathrm{cc}})\ln(e r_0)$ in terms of the largest connected component size $N_{\mathrm{cc}}$ and maximum rank $r_0$; we pair it with slot separation (Lemma~(lem:slot-sep)), hybrid domination (Lemma~(lem:hybrid-dom)), and a Product Swap-Bijection LLL (Lemma~(lem:prod-lll)) hard-wiring rainbow injectivity into the edge-colouring injection $\sigma$ with zero collision events. Second, Proposition~(prop:lemmaA) embeds layered bounded-size $t$-gadgets in $G_1$ to absorb $X_{\mathrm{vert}}$ into the embedded gadget interiors $\phi_0(W_\bullet)$ and either absorb $X_{\mathrm{col}}$ (exact mode) or land in the reserved strip $(0, \gamma_{\mathrm{res}}]$ (bin mode).
 
-Because the Round-1 dual event $\cE_{\mathrm{dual}}(Q)$ cannot be union-bounded over infinitely many palettes $Q \ge e(H)$, the single $Q$-independent copy resolves the entire infinite tail $Q \ge Q_{\min}(H; n, \delta_0)$ at once and collapses the exact-palette union bound to the finite window $Q \in [e(H), Q_{\min}) \subseteq (\omega^2, 2\Delta n / k]$. The piecewise threshold~(eq:Qmin) reflects two structural cutoffs. First, at $e(H) = n^{4\delta_0}$, exact slot separation via Lemma~(lem:slot-sep)(c) thins edge density by $\alpha = 1/e(H)$ on top of the $1/e(H)$ uniform-slot factor, yielding per-colour density $p_*(n)/e(H)^2$; its quadratic loss $1/e(H)^2 \ge n^{-8\delta_0}$ fits within the budgeted $n^{8\delta_0}$ density slack precisely for $e(H) \le n^{4\delta_0}$. Second, at $e(H) = n/(4k)$, sparser hypergraphs satisfy $|U(H)| \le n/4 < n/2$ and permit direct vertex deletion without Round-1 pre-embedding, whereas $e(H) > n/(4k)$ uses Round-1 bin pre-embedding into $(0, \gamma_{\mathrm{res}}]$ with wider surplus $\omega^{-1/2} \gg \gamma_{\mathrm{res}}$.
+Third, Lemma~(lem:prod-lll) yields deterministic cover-weight lower bounds $\tau_{q_{\mathrm{col}}} \ge \frac{2}{k}\delta n$ or $\frac{2}{k}\delta m$---in the two-round regimes after Round-1 pre-embedding (Proposition~(prop:lemmaB)) and directly on un-pre-embedded host subsets in the sparse and half-active regimes (Proposition~(prop:unpre))---which combine with Theorem~(thm:cover) and Lemma~(lem:hybrid-dom) to prove Theorem~(thm:rainbow). Finally, for Theorem~(thm:transversal), an exact $S_Q$-symmetry coupling on the union $\widetilde{G} = \bigcup_{c=1}^Q G_c'$ of coupled subgraphs $G_c' \subseteq G_c$ reduces spanning transversal universality directly to Theorem~(thm:rainbow)(a).
+
+Because the Round-1 dual pre-embedding event $\cE_{\mathrm{dual}}(Q)$ cannot be union-bounded over infinitely many palettes $Q \ge e(H)$, the single $Q$-independent copy resolves the entire infinite tail $Q \ge Q_{\min}(H; n, \delta_0)$ at once and collapses the exact-palette union bound to the finite window $Q \in [e(H), Q_{\min}) \subseteq (\omega^2, 2\Delta n / k]$. The piecewise threshold~(eq:Qmin) reflects two structural cutoffs. First, at $e(H) = n^{4\delta_0}$, exact slot separation via Lemma~(lem:slot-sep)(c) thins edge density by a factor $\alpha = 1/e(H)$ on top of the $1/e(H)$ uniform-slot factor, yielding per-colour density $p_*(n)/e(H)^2$ for the thinned edge density $p_*(n) := n^{-1/\lambda + 20\delta_0}$; its quadratic loss $1/e(H)^2 \ge n^{-8\delta_0}$ fits within the budgeted $n^{8\delta_0}$ density slack precisely for $e(H) \le n^{4\delta_0}$. Second, at $e(H) = n/(4k)$, sparser hypergraphs satisfy $|U(H)| \le n/4 < n/2$ and permit direct vertex deletion without Round-1 pre-embedding, whereas $e(H) > n/(4k)$ uses Round-1 bin pre-embedding into $(0, \gamma_{\mathrm{res}}]$ with wider surplus $\omega^{-1/2} \gg \gamma_{\mathrm{res}}$.
 
 \begin{figure}[htbp]
 \centering
 \begin{tikzpicture}[
   >=Stealth,
-  node distance=0.45cm and 0.42cm,
-  box/.style={draw=black!65, rounded corners=3pt, text width=3.82cm, align=flush left, font=\footnotesize, inner sep=5pt},
-  r3box/.style={draw=black!65, rounded corners=3pt, text width=4.38cm, align=flush left, font=\footnotesize, inner sep=5pt},
-  widebox/.style={draw=black!65, rounded corners=3pt, text width=5.85cm, align=flush left, font=\footnotesize, inner sep=5pt},
-  arr/.style={->, thick, black!70},
-  darr/.style={->, thick, dashed, black!65}
+  box/.style={draw=black!65, rounded corners=3pt, text width=3.95cm, align=flush left, font=\footnotesize, inner sep=5pt},
+  widebox/.style={draw=black!65, rounded corners=3pt, text width=5.40cm, align=flush left, font=\footnotesize, inner sep=5pt},
+  arr/.style={->, thick, black!70}
 ]
-  \node[box, fill=blue!5] (r1) {\parbox[t][2.95cm][t]{\linewidth}{\raggedright**Sec.~(sec:preembed**: Round-1 Pre-Embed)\\[2pt]
-    Embeds $t$-gadgets in $G_1$ absorbing $X_{\mathrm{vert}}$ into $\phi_0(W_\bullet)$, and either absorbing $X_{\mathrm{col}}$ (exact mode) or landing in $(0,\gamma_{\mathrm{res}}]$ (bin mode).}};
+  \node[box, fill=blue!5] (r1) at (0, 0) {\parbox[t][2.30cm][t]{\linewidth}{\raggedright**Sec.~(sec:preembed**: Round-1 Pre-Embed)\\[2pt]
+    Prop.~(prop:lemmaA): $D$-separated $t$-gadgets in $G_1$ for dense bin and exact-palette modes.}};
 
-  \node[box, fill=teal!5, right=of r1] (r2) {\parbox[t][2.95cm][t]{\linewidth}{\raggedright**Sec.~(sec:cover-bounds**: Cover Bounds)\\[2pt]
-    Product LLL (Lem.~(lem:prod-lll)) gives $\tau_{q_{\mathrm{col}}} \ge \frac{2}{k}\delta n$ (dense/host, Props.~(prop:lemmaB)(a), (prop:unpre)) and $\frac{2}{k}\delta m$ (exact, Prop.~(prop:lemmaB)(b)).}};
+  \node[box, fill=teal!5, right=0.55cm of r1] (r2a) {\parbox[t][2.30cm][t]{\linewidth}{\raggedright**Sec.~(sec:cover-bounds**: Two-Round Covers)\\[2pt]
+    Prop.~(prop:lemmaB) (via Lem.~(lem:prod-lll)): $\tau_{q_{\mathrm{col}}} \ge \frac{2}{k}\delta n$ (dense) and $\frac{2}{k}\delta m$ (exact).}};
 
-  \node[r3box, fill=orange!6, right=of r2] (r3) {\parbox[t][2.95cm][t]{\linewidth}{\raggedright**Sec.~(sec:toolbox**: Single-Log Cover)\\[2pt]
-    Thm.~(thm:cover) ($C_0 = 4{,}500$) gives failure $e^{-\Omega(n\omega^4)}$ (sparse/med.), $e^{-\Omega(n\omega^{9/2})}$ (dense), $e^{-\Omega(\omega^5 m)}$ (exact, beats $n^{k m}$), and $e^{-\Omega(n\omega^8)}$ (host, beats $e^{(\Delta/k) n \omega^7}$).}};
+  \node[box, fill=teal!5, below=0.38cm of r1] (r2b) {\parbox[t][2.35cm][t]{\linewidth}{\raggedright**Sec.~(sec:cover-bounds**: One-Round Covers)\\[2pt]
+    Prop.~(prop:unpre) (bypasses Sec.~(sec:preembed)): host-subset bounds $\tau_{q_{\mathrm{col}}} \ge \frac{2}{k}\delta n$ for sparse/half-active regimes.}};
 
-  \node[widebox, fill=gray!8, below=1.25cm of r1.south west, anchor=north west] (t1) {\parbox[t][1.70cm][t]{\linewidth}{\raggedright**Sec.~(sec:proof-rainbow**: Theorem~\ref{thm:rainbow) (Rainbow)}\\[2pt]
-    Exact palette $Q \ge \max(1, e(H))$, $Q$-independent copy for $Q \ge Q_{\min}$, and prescribed patterns.}};
+  \node[box, fill=orange!6, right=0.55cm of r2a.north east, anchor=north west] (r3) {\parbox[t][5.38cm][t]{\linewidth}{\raggedright**Sec.~(sec:toolbox**: Probabilistic Toolbox)\\[2pt]
+    Thm.~(thm:cover) ($C_0 = 4{,}500$): $\delta_{\mathrm{cov}}$-free single-log cover bound.\\[4pt]
+    Lem.~(lem:slot-sep): $Q$-free slot separation.\\[4pt]
+    Lem.~(lem:hybrid-dom): single-valued hybrid domination.}};
 
-  \node[widebox, fill=purple!5, below=1.25cm of r3.south east, anchor=north east] (t2) {\parbox[t][1.70cm][t]{\linewidth}{\raggedright**Sec.~(sec:proof-transversal**: Theorem~\ref{thm:transversal) (Collections)}\\[2pt]
-    Part~(a): $S_Q$-coupling from Thm.~(thm:rainbow)(a); Part~(b): Prop.~(prop:unpre)(a) + Thm.~(thm:cover) directly on $E_0 \times \pi(E(H))$ + Harris.}};
+  \node[widebox, fill=gray!8, below=1.05cm of r2b.south west, anchor=north west] (t1) {\parbox[t][2.05cm][t]{\linewidth}{\raggedright**Sec.~(sec:proof-rainbow**: Theorem~\ref{thm:rainbow) (Rainbow)}\\[2pt]
+    Exact palettes $Q \ge \max(1, e(H))$, $Q$-independent copy ($Q \ge Q_{\min}$), and prescribed patterns.}};
 
-  
-  \draw[arr] (r1) -- (r2);
-
-  
-  \draw[arr] (r2.south) -- ++(0,-0.55) -| ([xshift=0.55cm]t1.north);
-  \draw[arr] ([xshift=-1.45cm]r3.south) -- ++(0,-0.55) -- node[above=1pt, font=\scriptsize, pos=0.45] {via Lem.~(lem:hybrid-dom)} ([yshift=-0.55cm]r2.south);
+  \node[widebox, fill=purple!5, below=1.05cm of r3.south east, anchor=north east] (t2) {\parbox[t][2.05cm][t]{\linewidth}{\raggedright**Sec.~(sec:proof-transversal**: Theorem~\ref{thm:transversal) (Collections)}\\[2pt]
+    Spanning transversals across $(G_1, \dots, G_Q)$ at the optimal threshold $p_0 = Q^{-1} n^{-1/\lambda + o(1)}$.}};
 
   
-  \draw[arr] (t1) -- node[above=1pt, font=\scriptsize] {$S_Q$} node[below=1pt, font=\scriptsize] {(a)} (t2);
+  \draw[arr] (r1) -- (r2a);
 
   
-  \draw[darr] ([xshift=1.35cm]r3.south) -- node[left=2pt, font=\scriptsize, align=right] {Part~(b): direct\\on $E_0 \times \pi(E(H))$} ([xshift=1.35cm]r3.south |- t2.north);
-  \draw[darr] (r2.north) -- ++(0,0.45) -| ([xshift=0.38cm]r3.east |- t2.east) -- (t2.east);
-  \node[font=\scriptsize, above=2pt] at ($ (r2.north)!0.5!([xshift=0.38cm]r3.east |- r2.north) + (0,0.45) $) {Part~(b): Prop.~(prop:unpre)(a) (no R1/Lem.~(lem:hybrid-dom))};
+  \coordinate (rail) at ($(r2b.south)!0.48!(t1.north)$);
+  \draw[thick, black!70] (r2b.south) -- (r2b.south |- rail);
+  \draw[thick, black!70] (r2a.south) -- (r2a.south |- rail);
+  \draw[thick, black!70] ([xshift=-0.85cm]r3.south) -- ([xshift=-0.85cm]r3.south |- rail);
+  \draw[thick, black!70] (r2b.south |- rail) -- ([xshift=-0.85cm]r3.south |- rail)
+    node[above=1pt, font=\scriptsize, pos=0.78] {via Lem.~(lem:hybrid-dom)};
+  \draw[arr] (t1.north |- rail) -- (t1.north);
+
+  
+  \draw[arr] (t1) -- node[above=2pt, font=\scriptsize] {$S_Q$-coupling} (t2);
 \end{tikzpicture}
-\caption{Proof architecture: solid arrows show the two-round rainbow chain (combining Propositions~(prop:lemmaB)--(prop:unpre) with Theorem~(thm:cover) via Lemma~(lem:hybrid-dom)) and the $S_Q$-coupling to Theorem~(thm:transversal)(a); dashed arrows show the direct product-space route for Theorem~(thm:transversal)(b).}
+\caption{Module dependency graph across Sections~(sec:toolbox)--(sec:proof-transversal), separating the two-round pre-embedded branch (Proposition~(prop:lemmaA) $\to$ Proposition~(prop:lemmaB)) from the one-round host-subset branch (Proposition~(prop:unpre)).}
 
 \end{figure}
 
@@ -167,6 +156,8 @@ we have
   M_p(\cF) \;\ge\; \frac{2\bigl(-\ln(1 - p)\bigr)}{3 q}\,\tau_q(\cF) \;\ge\; \frac{2 p}{3 q}\,\tau_q(\cF),
 \end{equation}
 or equivalently $\PP\bigl(V_p \in \cI(\cF)\bigr) \le (1 - p)^{\frac{2}{3 q}\tau_q(\cF)} \le \exp\bigl(-\frac{2 p}{3 q}\,\tau_q(\cF)\bigr)$.
+
+We assemble the proof of Theorem~(thm:cover) in five stages. Passing to the minimal antichain $\cF_0$ and splitting along its disjoint $2$-section connected components reduces the claim to a single antichain on $N_0 \le N_{\mathrm{cc}}$ vertices with rank $r_0$. Writing $h_{\cF_0}(u) := M_{1 - e^{-u}}(\cF_0)$ and applying the mean value theorem to $F(t) := t^{-1} h_{\cF_0}(t^2)$ (via hard-core calculus, Lemma~(lem:hardcore)) extracts a single density $\rho_0 = \Omega(p)$ where both the expected blocked count $B_{\rho_0}(\cF_0)$ and the entropy deficit $\widetilde{D}(\cF_0, \rho_0)$ are controlled by $M_p(\cF_0) / (-\ln(1 - p))$. Whenever $r_0$ lies below the small-edge floor $K_{\mathrm{fl}} = \rho_0 / (240 q)$, the minimal-residual bijection (Lemma~(lem:small-edge)) closes the cover bound immediately. For $r_0 > K_{\mathrm{fl}}$, Proposition~(prop:telescoping) iterates $T = O(\Lambda\ln(e r_0))$ steps (with $\Lambda := \ln N_0$) of zero-drift $\gamma$-thinning (Lemma~(lem:thinning)), cliff switching (Lemma~(lem:cliff)), and a $2$-rule $\beta$-spreadness decision tree (Lemma~(lem:outer-tree)) to drive surviving edges down through rank buckets shrinking by a $\frac{1}{2\Lambda}$ fraction per bucket into the small-edge floor. Finally, edges that stall in high rank buckets across all $T$ steps are charged to an ancestor cover whose total weight is suppressed by Abel summation (Lemma~(lem:abel)) and a forward exponential supermartingale.
 
 To prove Theorem~(thm:cover), we work with the hard-core measure on $\cI(\cH)$ for a finite set $V$, a hypergraph $\cH \subseteq 2^V \setminus \{\emptyset\}$, and $\rho \in (0, 1)$. Set $\lambda_\rho := \frac{\rho}{1 - \rho}$, $Z_{\cH}(\lambda_\rho) := \sum_{Y \in \cI(\cH)} \lambda_\rho^{|Y|} \ge 1$, and $\mu_\rho^{\cH}(Y) := \lambda_\rho^{|Y|} / Z_{\cH}(\lambda_\rho)$, so that $e^{-M_\rho(\cH)} = (1 - \rho)^{|V|} Z_{\cH}(\lambda_\rho)$. For $I \subseteq V$, put $p_I^{\cH, \rho} := \PP_{\mu_\rho^{\cH}}(I \subseteq Y)$. Define the set of blocked vertices $U_{\cH}(Y) := \{u \in V \setminus Y : Y \cup \{u\} \notin \cI(\cH)\}$, the blocking probability $b_v(\cH, \rho) := \PP_{\mu_\rho^{\cH}}(v \in U_{\cH}(Y))$, and the expected number of blocked vertices
 \[
@@ -273,10 +264,11 @@ Next, we combine $\gamma$-thinning with a switching bound for edges whose residu
 For a finite ordered set $(V, <)$, antichains $\cG_{\mathrm{rem}} \subseteq \cH \subseteq 2^V \setminus \{\emptyset\}$ with $\rank(\cG_{\mathrm{rem}}) \le k_i$, integers $1 \le k_{i+1} \le k_i$, reals $\rho, \gamma, c \in (0, 1)$, $\rho' := \frac{(1 - \gamma)\rho}{1 - \gamma\rho}$, and $A \in \cI(\cH)$, define
 \begin{align*}
   \cG_{\mathrm{rem}, A}^* &\;:=\; \Min\bigl\{E \setminus A : E \in \cG_{\mathrm{rem}},\; (E \setminus A) \cap S_{\cH}(A) = \emptyset\bigr\}, \\
-  \cK_A^* &\;:=\; \bigl\{F \in \cH_A : \exists G \in \cG_{\mathrm{rem}, A}^*,\; F \subseteq G\bigr\}, \qquad \cF_{\mathrm{top}}(A) \;:=\; \bigl\{F \in \cK_A^* : |F| > k_{i+1}\bigr\}, \\
-  \cC_{\mathrm{cliff}}(A) &\;:=\; \bigl\{I \subseteq V_A : |I| > k_{i+1},\; (\exists F \in \cF_{\mathrm{top}}(A),\, I \subseteq F),\; p_I^{\cH_A, \rho'} < (c\rho')^{|I|}, \\
-  &\qquad\qquad \exists v \in I,\; p_{I \setminus \{v\}}^{\cH_A, \rho'} \ge (c\rho')^{|I| - 1}\bigr\}, \\
-  \cF_{\mathrm{surv}}^*(A) &\;:=\; \bigl\{F \in \cF_{\mathrm{top}}(A) : \neg\exists I \in \cC_{\mathrm{cliff}}(A),\; I \subseteq F\bigr\}.
+  \cK_A^* &\;:=\; \bigl\{F \in \cH_A : F \subseteq G \text{ for some } G \in \cG_{\mathrm{rem}, A}^*\bigr\}, \\
+  \cF_{\mathrm{top}}(A) &\;:=\; \bigl\{F \in \cK_A^* : |F| > k_{i+1}\bigr\}, \\
+  \cC_{\mathrm{cliff}}(A) &\;:=\; \bigl\{I \subseteq V_A : |I| > k_{i+1},\; I \subseteq F \text{ for some } F \in \cF_{\mathrm{top}}(A),\; p_I^{\cH_A, \rho'} < (c\rho')^{|I|}, \\
+  &\qquad\qquad \text{and } p_{I \setminus \{v\}}^{\cH_A, \rho'} \ge (c\rho')^{|I| - 1} \text{ for some } v \in I\bigr\}, \\
+  \cF_{\mathrm{surv}}^*(A) &\;:=\; \bigl\{F \in \cF_{\mathrm{top}}(A) : \text{no } I \in \cC_{\mathrm{cliff}}(A) \text{ satisfies } I \subseteq F\bigr\}.
 \end{align*}
 When $k_{i+1} = k_i$, all three sets $\cF_{\mathrm{top}}(A)$, $\cC_{\mathrm{cliff}}(A)$, and $\cF_{\mathrm{surv}}^*(A)$ are empty. When $k_{i+1} < k_i$, antichainness ensures $I \setminus \{v\} \in \cI(\cH_A)$ and $p_F^{\cH_A, \rho'} = 0$ for every $I \subseteq F \in \cF_{\mathrm{top}}(A)$, so $\cC_{\mathrm{cliff}}(A)$ captures both full top edges $I = F$ and proper cliffs $I \subsetneq F$.
 
@@ -291,7 +283,7 @@ Fix $m := k_i - j \in \{k_{i+1} + 1, \dots, k_i\}$. For each $A \in \cI(\cH)$ an
 
 We verify that $(A, I) \mapsto (Z_I, T_{\mathrm{diff}})$ is injective. If $(A_1, I_1)$ and $(A_2, I_2)$ share $(Z_I, T_{\mathrm{diff}})$, then $I_2 \setminus A_1 \subseteq (A_2 \sqcup I_2) \setminus A_1 = I_1$, hence $E_2' \setminus A_1 = (I_2 \setminus A_1) \cup (T_{\mathrm{diff}} \setminus A_1) \subseteq E_1' \setminus A_1 \in \cG_{\mathrm{rem}, A_1}^*$. Consequently $(E_2' \setminus A_1) \cap S_{\cH}(A_1) = \emptyset$, minimality forces $E_2' \setminus A_1 = E_1' \setminus A_1$, and $I_1 \cap T_{\mathrm{diff}} = \emptyset$ forces $I_1 \subseteq I_2$, giving $I_1 = I_2$ and $A_1 = A_2$ by symmetry.
 
-Write $\mu' := \mu_{\rho'}^{\cH_A}$ and $p_S := p_S^{\cH_A, \rho'}$. Let $v \in I$ be $<$-least such that $p_J \ge (c\rho')^{m - 1}$ for $J := I \setminus \{v\} \in \cI(\cH_A)$, and put $A^* := A \sqcup J \in \cI(\cH)$. Conditioning $R \sim \mu'$ on $\{J \subseteq R\}$ induces $\mu_{\rho'}^{\cH'}$ on $V_A \setminus J$ (with $\cH' := \Min\{E \setminus J : E \in \cH_A\}$), where $p_{\{v\}}^{\cH', \rho'} = p_I / p_J$ and $\{v \in U_{\cH'}(R \setminus J)\} = \{v \in U_{\cH_A}(R)\}$. Lemma~(lem:hardcore)(a) gives $\PP_{\mu'}(v \in U_{\cH_A}(R) \mid J \subseteq R) = 1 - \frac{p_I}{\rho' p_J} > 1 - c$, whence $\PP_{\mu'}(J \subseteq R,\, v \in U_{\cH_A}(R)) > (1 - c)(c\rho')^{m - 1}$.
+Write $\mu' := \mu_{\rho'}^{\cH_A}$ and $p_S := p_S^{\cH_A, \rho'}$. Let $v \in I$ be the $<$-least vertex such that $p_{I \setminus \{v\}} \ge (c\rho')^{m - 1}$, set $J := I \setminus \{v\} \in \cI(\cH_A)$, and put $A^* := A \sqcup J \in \cI(\cH)$. Conditioning $R \sim \mu'$ on $\{J \subseteq R\}$ induces $\mu_{\rho'}^{\cH'}$ on $V_A \setminus J$ (with $\cH' := \Min\{E \setminus J : E \in \cH_A\}$), where $p_{\{v\}}^{\cH', \rho'} = p_I / p_J$ and $\{v \in U_{\cH'}(R \setminus J)\} = \{v \in U_{\cH_A}(R)\}$. Lemma~(lem:hardcore)(a) gives $\PP_{\mu'}(v \in U_{\cH_A}(R) \mid J \subseteq R) = 1 - \frac{p_I}{\rho' p_J} > 1 - c$, whence $\PP_{\mu'}(J \subseteq R,\, v \in U_{\cH_A}(R)) > (1 - c)(c\rho')^{m - 1}$.
 
 In the coupling $(Y, A_{\mathrm{draw}})$ of Lemma~(lem:thinning)(a), the map $R \mapsto Y^* := A \sqcup R$ bijects $\{R \in \cI(\cH_A) : J \subseteq R,\, v \in U_{\cH_A}(R)\}$ onto $\{Y^* \in \cI(\cH) : A^* \subseteq Y^*,\, v \in U_{\cH}(Y^*)\}$ with $\PP(Y = Y^*,\, A_{\mathrm{draw}} = A) = \bigl(\frac{1 - \gamma}{\gamma}\bigr)^{m - 1}\PP(Y = Y^*,\, A_{\mathrm{draw}} = A^*)$. Using $q / \rho' = \frac{1 - \gamma\rho}{(1 - \gamma)L}$, we obtain
 \[
@@ -361,9 +353,9 @@ We structure the proof into three parts: calibrating the rank and activity sched
 
 *Rank and activity schedules.* To keep the cliff-switching entropy $\binom{N_0}{\le j} < 2 e^{k_i / 2}$ below the cliff decay while matching the bucket count $s = O(\Lambda\ln(e r_0))$ to $T$, we shrink ranks by a $\frac{1}{2\Lambda}$ fraction per bucket: set $k_0 := r_0$ and $k_{i+1} := \lfloor (1 - \frac{1}{2\Lambda}) k_i \rfloor$ until the first index $s \ge 1$ with $k_s \le K_{\mathrm{fl}}$, and put $k_{s+1} := k_s$. Then $\Lambda \ge \ln 136{,}464 > 11.8238$ (so $\ln\Lambda > 2.4701$), $K_{\mathrm{fl}} \ge \frac{2{,}883}{1{,}600}\Lambda\ln(e r_0) > \max\bigl(\frac{9}{5}\Lambda(1 + \ln r_0),\, 273.21,\, 20\Lambda\bigr)$, $k_{s-1} \ge 274 > K_{\mathrm{fl}} \ge k_s \ge 262$, and $u_i := \frac{k_i - k_{i+1}}{k_i} < u_* := \frac{1}{2\Lambda} + \frac{1}{K_{\mathrm{fl}}} < \frac{11}{20\Lambda} < 0.0466$ for every $i < s$.
 
-Using the binary entropy bound $h_2(u) := -u\ln u - (1 - u)\ln(1 - u) \le u\ln(e/u)$ (from $\ln(1 - u) \ge -\frac{u}{1 - u}$), we have $\delta_w := \frac{3}{5} u_* + h_2(u_*) < \frac{11}{20\Lambda}(\ln\Lambda + 2.2) < 0.22$, so $w_0 := \frac{14}{25} - \delta_w > 0.34$ and $A := \frac{26}{25 w_0}$ satisfies $0 < A - \frac{13}{7} = \frac{26\delta_w}{14 w_0} < \frac{3.025(\ln\Lambda + 2.2)}{\Lambda}$. Since $s - 1 \le 2\Lambda\ln(r_0 / k_{s-1})$, setting $T := s + \bigl\lfloor A\Lambda\ln\bigl(\frac{e r_0}{k_{s-1}}\bigr)\bigr\rfloor$ yields
+Using the binary entropy bound $h_2(u) := -u\ln u - (1 - u)\ln(1 - u) \le u\ln(e/u)$ (from $\ln(1 - u) \ge -\frac{u}{1 - u}$), we have $\delta_w := \frac{3}{5} u_* + h_2(u_*) < \frac{11}{20\Lambda}(\ln\Lambda + 2.2) < 0.22$, so $w_0 := \frac{14}{25} - \delta_w > 0.34$ and $A_* := \frac{26}{25 w_0}$ satisfies $0 < A_* - \frac{13}{7} = \frac{26\delta_w}{14 w_0} < \frac{3.025(\ln\Lambda + 2.2)}{\Lambda}$. Since $s - 1 \le 2\Lambda\ln(r_0 / k_{s-1})$, setting $T := s + \bigl\lfloor A_*\Lambda\ln\bigl(\frac{e r_0}{k_{s-1}}\bigr)\bigr\rfloor$ yields
 \[
-  (s - 1) + A\Lambda\ln\!\left(\frac{e r_0}{k_{s-1}}\right) \;<\; T \;<\; T_{\mathrm{eff}}\,\Lambda\ln(e r_0), \qquad T_{\mathrm{eff}} \;:=\; (2 + A)\!\left(1 - \frac{\ln K_{\mathrm{fl}}}{\ln(e r_0)}\right).
+  (s - 1) + A_*\Lambda\ln\!\left(\frac{e r_0}{k_{s-1}}\right) \;<\; T \;<\; T_{\mathrm{eff}}\,\Lambda\ln(e r_0), \qquad T_{\mathrm{eff}} \;:=\; (2 + A_*)\!\left(1 - \frac{\ln K_{\mathrm{fl}}}{\ln(e r_0)}\right).
 \]
 Because $x \mapsto \frac{\ln(\frac{9}{5}\Lambda x)}{x}$ decreases on $[1, \infty)$ and $\ln(e r_0) \le 1 + \Lambda$ with $\frac{\Lambda}{1 + \Lambda} > 0.922$, we get $\frac{\ln K_{\mathrm{fl}}}{\ln(e r_0)} > \frac{2\ln\Lambda + 0.58}{1 + \Lambda} > \frac{1.844\ln\Lambda + 0.534}{\Lambda}$. It follows that $T_{\mathrm{eff}} < \frac{27}{7}(1 - \delta_T)$ with $\delta_T := \frac{0.57\ln\Lambda}{\Lambda}$, and $T < \frac{27}{7}\Lambda\ln(e r_0) < 3 K_{\mathrm{fl}}$.
 
@@ -373,11 +365,13 @@ Put $\alpha_t := 1 + d_{\mathrm{sw}}\frac{T - t}{T}$, $\mu_D := \frac{1 + d_{\ma
 
 *Single-branch kernel, ancestor cover, and telescoping $\Sigma_{\mathrm{main*}$.} Fix a linear order $<$ on $V$, inducing the size-then-lexicographic order $\prec_{\mathrm{sz}}$ on $2^V$. Define $\bkt(m) := i$ if $k_{i+1} < m \le k_i$ ($i < s$) and $\bkt(m) := s$ if $m \le k_s$. A *state* is a triple $\mathfrak{s} = (V', \cH, \cG)$ with $V' \subseteq V$, antichains $\cG \subseteq \cH \subseteq 2^{V'} \setminus \{\emptyset\}$, and $\rank(\cG) \le r_0$. Split $\cG = \bigsqcup_{i=0}^s \cG^{(i)}$ according to $\bkt(|E|)$ and set $\cG^{> k_s} := \bigsqcup_{i=0}^{s-1} \cG^{(i)}$.
 
-At step $t \in [T]$ from state $\mathfrak{s} = (V', \cH, \cG)$, we first sample $A \in \cI(\cH)$ with weight $\nu_{\gamma_t}(A)$. For each $0 \le i \le s$, form $\cK_i(A) := \cK_A^{*,(i)}$ and $\cC_i(A) := \cC_{\mathrm{cliff}}^{(i)}(A)$ on $(\cH, \cG^{(i)}, k_i, k_{i+1}, \rho_{t-1}, \rho_t)$ (noting $\cF_{\mathrm{top}}^{(s)} = \cC_s(A) = \emptyset$ since $k_{s+1} = k_s$), and put $\cC^{\mathrm{thin}} := \{\{u\} : u \in S_{\cH}(A)\} \cup \bigcup_{i=0}^s \cC_i(A)$. For $E \in \cG^{(i)}$ with $E \cap S_{\cH}(A) = \emptyset$, let $F_E$ be the $\prec_{\mathrm{sz}}$-first set in $\cK_i(A)$ contained in $E \setminus A$, and define $\phi_{\mathfrak{s}, A}^{\mathrm{mid}} : \cG \to \cH_A \cup \{\bot\}$ by
+At step $t \in [T]$ from state $\mathfrak{s} = (V', \cH, \cG)$, we first sample $A \in \cI(\cH)$ with weight $\nu_{\gamma_t}(A)$. For each $0 \le i \le s$, let $\cK_i(A)$, $\cF_{\mathrm{top}, i}(A)$, $\cC_i(A)$, and $\cF_{\mathrm{surv}, i}^*(A)$ denote the families $\cK_A^*$, $\cF_{\mathrm{top}}(A)$, $\cC_{\mathrm{cliff}}(A)$, and $\cF_{\mathrm{surv}}^*(A)$ formed on the bucket-$i$ instance $(\cH, \cG^{(i)}, k_i, k_{i+1}, \rho_{t-1}, \rho_t)$ (noting $\cF_{\mathrm{top}, s}(A) = \cC_s(A) = \emptyset$ since $k_{s+1} = k_s$), and put $\cC^{\mathrm{thin}} := \{\{u\} : u \in S_{\cH}(A)\} \cup \bigcup_{i=0}^s \cC_i(A)$.
+
+For $E \in \cG^{(i)}$ with $E \cap S_{\cH}(A) = \emptyset$, let $F_E$ be the $\prec_{\mathrm{sz}}$-first set in $\cK_i(A)$ contained in $E \setminus A$, and define $\phi_{\mathfrak{s}, A}^{\mathrm{mid}} : \cG \to \cH_A \cup \{\bot\}$ by
 \[
   \phi_{\mathfrak{s}, A}^{\mathrm{mid}}(E) \;:=\; \begin{cases}
     \bot, & \text{if } E \cap S_{\cH}(A) \neq \emptyset, \\
-    \bot, & \text{if } E \cap S_{\cH}(A) = \emptyset,\; |F_E| > k_{i+1},\; \text{and } \exists I \in \cC_i(A),\; I \subseteq F_E, \\
+    \bot, & \text{if } E \cap S_{\cH}(A) = \emptyset,\; |F_E| > k_{i+1},\; \text{and some } I \in \cC_i(A) \text{ satisfies } I \subseteq F_E, \\
     F_E, & \text{otherwise.}
   \end{cases}
 \]
@@ -388,7 +382,7 @@ Let $(\Omega_T, P)$ be the finite space of all $T$-step trajectories $\omega = (
 \[
   \sum_{r=j'}^{s-1} m_r(t_0 \to T)\, w_r \;>\; \frac{26}{25}\,k_{j'}\Lambda.
 \]
-Choosing an optimal $q$-cover $\cC_{\mathrm{base}}$ of $\cG_T(\omega)^{(s)}$, the union $\cC(\omega) := \bigcup_{t=1}^T \cC_t(\omega) \cup \cC_{\mathrm{base}} \cup \cA_{\mathrm{bad}}(\omega)$ covers $\cF_0$: tracing $X_0 := E_0 \in \cF_0$ via $X_t := \phi_t(X_{t-1})$, either some $X_t = \bot$ (covered by $\cC_t$), or $X_T \in \cG_T^{(s)}$ (covered by $\cC_{\mathrm{base}}$), or else Lemma~(lem:abel) supplies $j' < s$ with $m_{j'} \ge 1$ and $\sum_{r=j'}^{s-1} m_r k_r > A k_{j'}\Lambda$, so $t_0 := \min\{t : \bkt(|X_t|) = j'\} < T$ puts $X_{t_0} \subseteq E_0$ into $\cA_{\mathrm{bad}}(\omega)$. Averaging over $\Omega_T$ gives $\tau_q(\cF_0) \le \Sigma_{\mathrm{main}} + \Sigma_{\mathrm{bad}}$, where
+Choosing an optimal $q$-cover $\cC_{\mathrm{base}}$ of $\cG_T(\omega)^{(s)}$, the union $\cC(\omega) := \bigcup_{t=1}^T \cC_t(\omega) \cup \cC_{\mathrm{base}} \cup \cA_{\mathrm{bad}}(\omega)$ covers $\cF_0$: tracing $X_0 := E_0 \in \cF_0$ via $X_t := \phi_t(X_{t-1})$, either some $X_t = \bot$ (covered by $\cC_t$), or $X_T \in \cG_T^{(s)}$ (covered by $\cC_{\mathrm{base}}$), or else Lemma~(lem:abel) supplies $j' < s$ with $m_{j'} \ge 1$ and $\sum_{r=j'}^{s-1} m_r k_r > A_* k_{j'}\Lambda$, so $t_0 := \min\{t : \bkt(|X_t|) = j'\} < T$ puts $X_{t_0} \subseteq E_0$ into $\cA_{\mathrm{bad}}(\omega)$. Averaging over $\Omega_T$ gives $\tau_q(\cF_0) \le \Sigma_{\mathrm{main}} + \Sigma_{\mathrm{bad}}$, where
 \[
   \Sigma_{\mathrm{main}} \;:=\; \EE\!\left[\sum_{t=1}^T w_q(\cC_t) + \tau_q\bigl(\cG_T^{(s)}\bigr)\right], \qquad \Sigma_{\mathrm{bad}} \;:=\; \EE\bigl[w_q(\cA_{\mathrm{bad}})\bigr].
 \]
@@ -409,11 +403,11 @@ Fix $t_0 < T$, $j' < s$, a positive-weight prefix $\omega_{\le t_0}$, and $F_* \
 \[
   Z_t \;:=\; \ind\bigl[Y_t \in \cG_t^{> k_s}\bigr]\,\exp\!\left(\sum_{u = t_0 + 1}^t w_{\bkt(|Y_{u-1}|)}\,\ind\bigl[\bkt(|Y_u|) = \bkt(|Y_{u-1}|)\bigr]\right) \qquad (Z_{t_0} = 1).
 \]
-Conditioning on $(\omega_{\le t-1}, A_t)$, Lemma~(lem:outer-tree)(c) gives
+Fix any $t \in (t_0, T]$ and condition on $(\omega_{\le t-1}, A_t)$. If $Y_{t-1} \notin \cG_{t-1}^{> k_s}$, then $Z_t = Z_{t-1} = 0$. Otherwise $Z_{t-1} \ge 1$; setting $r := \bkt(|Y_{t-1}|) < s$ and $F := \phi_{\mathfrak{s}_{t-1}, A_t}^{\mathrm{mid}}(Y_{t-1})$, if $F \neq \bot$ and $|F| > k_{r+1}$, then $F \in \cF_{\mathrm{surv}, r}^*(A_t)$ and $\prec_{\mathrm{sz}}$ minimizes size, so Lemma~(lem:outer-tree)(c) gives
 \[
   \EE_{\ell_t}[Z_t \mid \omega_{\le t-1}, A_t] \;\le\; \bigl(1 + e^{w_r} p_{\mathrm{stall}}(r)\bigr) Z_{t-1} \;<\; e^{\varepsilon_{\mathrm{step}}} Z_{t-1},
 \]
-since if $Y_{t-1} \in \cG_{t-1}^{(r)}$ and $|F| > k_{r+1}$, then $F \in \cF_{\mathrm{surv}}^{*,(r)}(A_t)$ and $\prec_{\mathrm{sz}}$ minimizes size, while in all other cases $Z_t \le Z_{t-1}$. Iterating from $t = t_0 + 1$ to $T$ gives $\EE[Z_T \mid \omega_{\le t_0}] < e^{\varepsilon_{\mathrm{step}} T} < 2$, so Markov's inequality bounds the conditional probability that $F_*$ enters $\cA_{\mathrm{bad}}$ via $(t_0, j')$ by $2 e^{-\frac{26}{25} k_{j'}\Lambda}$.
+while if $F = \bot$ or $|F| \le k_{r+1}$, then $Z_t \le Z_{t-1} < e^{\varepsilon_{\mathrm{step}}} Z_{t-1}$ deterministically. In all cases $\EE_{\ell_t}[Z_t \mid \omega_{\le t-1}, A_t] \le e^{\varepsilon_{\mathrm{step}}} Z_{t-1}$, and iterating from $t = t_0 + 1$ to $T$ gives $\EE[Z_T \mid \omega_{\le t_0}] \le e^{\varepsilon_{\mathrm{step}} T} < 2$, so Markov's inequality bounds the conditional probability that $F_*$ enters $\cA_{\mathrm{bad}}$ via $(t_0, j')$ by $2 e^{-\frac{26}{25} k_{j'}\Lambda}$.
 
 Combining Lemma~(lem:hardcore)(d) ($q^{|F_*|} < 2 q B_{\rho_{t_0}}(\cH_{t_0})$), the size bound $|\cG_{t_0}^{(j')}| \le \sum_{b=1}^{k_{j'}} \binom{N_0}{b} < e^{k_{j'}\Lambda}$, and the telescoping estimate~(eq:tel-bound), and summing over $t_0 < T$ and $j' < s$, we obtain
 \[
@@ -446,7 +440,7 @@ In both cases $\tau_q(\cF_0) < \frac{3}{2}\frac{q M_p(\cF_0)}{-\ln(1 - p)}$, and
 
 ### Colour-Slot Separation, Codegree Control, and Hybrid Domination
 
-To construct a single $Q$-independent rainbow copy across all palettes $Q \ge Q_{\min}$, we thin the continuous label interval $(\gamma_+, 1)$ into $Q_0'$ equally spaced open subintervals separated by buffer gaps of width $1/Q_{\min}$.
+To construct a single $Q$-independent rainbow copy across all palettes $Q \ge Q_{\min}$, we thin the continuous label interval $(\gamma_+, 1)$ into $Q_0'$ equally spaced open subintervals $J_1, \dots, J_{Q_0'}$ separated by buffer gaps of width $1/Q_{\min}$. The piecewise definition of $(\gamma_+, \alpha)$ reflects whether Round~1 reserves an initial label strip $(0, \gamma]$: when $\gamma > 0$ (specifically $\gamma = \gamma_{\mathrm{res}}$ in dense bin mode), placing an extra leading buffer gap $(\gamma, \gamma + 1/Q_{\min}]$ before $J_1$ guarantees automatic pairwise separation exceeding $1/Q_{\min}$ between Round-1 and Round-2 edges at the cost of $Q_0'$ total gaps. When $\gamma = 0$ (no reserved strip), only the $Q_0' - 1$ interior gaps between consecutive slots are required, leaving positive density $\alpha = 1/m$ even at the exact boundary $Q_{\min} = Q_0' = m$ in part~\textup{(c)}.
 
 **Lemma ($Q$-free universal colour-slot separation).** 
 Let $E_0$ be a finite set, $p_2 \in (0, 1)$, $Q_0' \ge 1$ and $Q_{\min} \ge Q_0'$ be integers, and $\gamma \in [0, 1)$. Set
@@ -547,7 +541,7 @@ Fix integers $k \ge 3$ and $\Delta \ge 1$, and a real number $\varepsilon' \in (
   \Omega_0(k, \Delta, \varepsilon', D) \;:=\; \max\!\Bigl(8\Delta N_{\mathrm{gad}} (k\Delta)^{D + 2 K},\;\; 2 (8 s)^K 4^{\Delta K} K^{K + 3},\;\; \bigl(1000 s k \Delta^3 K^2 11^{k + 1} k!\bigr)^4\Bigr), \\
   n_0(k, \Delta, \varepsilon', D) \;:=\; \left\lceil \Omega_0(k, \Delta, \varepsilon', D)^{1 / \varepsilon'} \right\rceil.
 \end{gather*}
-For $n \ge n_0(k, \Delta, \varepsilon', D)$ and $p_1 \in (0, 1)$, set $\omega := n^{\varepsilon'} \ge \Omega_0$ and $\delta := \omega^{-1} = n^{-\varepsilon'}$. Each parameter plays a concrete scaling role: $s = \lceil 1/\varepsilon' \rceil$ ensures that $s$ disjoint covering rounds shrink uncovered roots by $\omega^{-1}$ per round down to zero; $t = \lceil 2/\varepsilon' \rceil + 1$ lets a single root grow by $\omega$ per layer to size $n$ in $t - 1$ layers so that the $t$-th layer avoids $X_{\mathrm{vert}}$ and seals $X_{\mathrm{vert}}$ inside the embedded interior $\phi_0(T_{t-1}) \subseteq \phi_0(W_\bullet)$; and $D = 2\lceil 2K/\varepsilon' \rceil + 1$ forces any Round-2 cover component meeting $s_i \ge 2$ gadgets to span at least $K s_i / \varepsilon'$ edges so that $\omega^{e(B_i)} \ge n^{K s_i}$ pays for all absorbed vertices.
+For $n \ge n_0(k, \Delta, \varepsilon', D)$ and $p_1 \in (0, 1)$, set $\omega := n^{\varepsilon'} \ge \Omega_0$ and $\delta := \omega^{-1} = n^{-\varepsilon'}$. Each parameter plays a concrete scaling role: $s = \lceil 1/\varepsilon' \rceil$ ensures that $s$ disjoint covering rounds shrink uncovered roots by $\omega^{-1}$ per round down to zero; $t = \lceil 2/\varepsilon' \rceil + 1$ lets a single root grow by $\omega$ per layer to size $n$ in $t - 1$ layers so that the $t$-th layer avoids $X_{\mathrm{vert}}$ and seals $X_{\mathrm{vert}}$ inside the embedded interior $\phi_0(T_{t-1}) \subseteq \phi_0(W_\bullet)$; and $D = 2\lceil 2K/\varepsilon' \rceil + 1$ forces any Round-2 cover component $B_i$ meeting $s_i \ge 2$ gadgets to span at least $K s_i / \varepsilon'$ edges so that $\omega^{e(B_i)} \ge n^{K s_i}$ pays for all absorbed vertices.
 
 For the $Q$-free universal bin partition, reserve the sublinear label interval $(0, \gamma_{\mathrm{res}}]$ via
 \[
@@ -602,7 +596,7 @@ For all $k \ge 3$, $\Delta \ge 1$, $\varepsilon' \in (0, 1/20]$, $n \ge n_0(k, \
 Each Round-1 gadget must be closed under hard extensions: a hard extension would break both the Round-1 double-counting bound in Lemma~(lem:layer-ext) and the Round-2 LLL estimate $n^{\tv} q^{\te} \ge \omega^{\te}$ in Proposition~(prop:lemmaB). Because every nonempty sub-hypergraph of $H \in \cH_n^{(k)}(\Delta, \varepsilon', p_1)$ satisfies the stronger $\omega^8$-density bound while hard extensions fail at $\omega^7$, iteratively absorbing hard extensions decreases the closure potential $h(F)$ by $\omega^{-\te}$ per step and terminates with $|T| \le \frac{k}{\varepsilon'} |S|$.
 
 **Lemma (Hard-extension closure).** 
-Let $n \ge 2$, $\varepsilon' \in (0, 1/20]$, $p_1 \in (0, 1)$, and $H \in \cH_n^{(k)}(\Delta, \varepsilon', p_1)$. For every nonempty $S \subseteq V(H)$ with $H[S]$ $2$-section connected, there exists $T \subseteq V(H)$ containing $S$ such that $H[T]$ is $2$-section connected, $T$ has no hard extensions in $H$, and $|T| - |S| \le (k - 1)(e(H[T]) - e(H[S])) \le \frac{k - 1}{\varepsilon'}(|S| - 1)$; hence $|T| \le \frac{k}{\varepsilon'} |S|$ (and $T = S$ when $|S| = 1$).
+Let $n \ge 2$, $\varepsilon' \in (0, 1/20]$, $p_1 \in (0, 1)$, and $H \in \cH_n^{(k)}(\Delta, \varepsilon', p_1)$. For every nonempty $S \subseteq V(H)$ such that $H[S]$ is $2$-section connected, there exists $T \subseteq V(H)$ containing $S$ such that $H[T]$ is $2$-section connected, $T$ has no hard extensions in $H$, and $|T| - |S| \le (k - 1)(e(H[T]) - e(H[S])) \le \frac{k - 1}{\varepsilon'}(|S| - 1)$; hence $|T| \le \frac{k}{\varepsilon'} |S|$ (and $T = S$ when $|S| = 1$).
 
 **Proof.** 
 Set $h(F) := n^{v(F)} p_1^{e(F)} \omega^{-8 e(F)}$ for $F \subseteq H$; then $h(F) \ge n$ whenever $e(F) \ge 1$, $p_1 \omega^{-8} < 1$, and $h(F) \le n^{v(F)}$. Starting from $S_0 := S$ and $F_0 := H[S_0]$, while $S_{i-1}$ admits a hard extension $F' \subseteq H$, set $S_i := V(F')$ and $F_i := H[S_i]$. Writing $\te(F_i) := e(F_i) - e(F_{i-1}) \ge \te(F') \ge 1$, we obtain
@@ -641,10 +635,39 @@ and set $\Delta^*(\cJ) := \max_x d_{\cJ}^*(x)$ and $\Delta_2^*(\cJ) := \max_{x \
 Let $n \ge n_0(k, \Delta, \varepsilon', D)$ and $p_1 \in (0, 1)$, and let $(M_{\mathrm{pal}}, Q_{\mathrm{den}}, \kappa, (B_j)_{j=1}^s, m_0)$ be either *bin mode* $(M_{\mathrm{bin}}, Q_{\mathrm{base}}, \beta, (B_j^{\mathrm{bin}}), m_{\mathrm{bin}})$ or *exact-palette mode* $(Q, Q, \chi_Q, (B_j^{(Q)}), m_Q)$ for a fixed integer $Q \in (\omega^2, \frac{2\Delta n}{k}]$.
 
   
-- *($\kappa$-rainbow admissible layer extension)* With probability at least $1 - \frac{1}{2}\exp(-\frac{1}{3}\omega^4)$ over $(G_1, \kappa)$, for every $j \in [s]$, every admissible pair $(J, L)$, every $\kappa$-labelled multiset $\cJ^{\kappa} = \{(\psi_\alpha, C_\alpha) : \alpha \in I\}$ with $1 \le e(\cJ) \le n$, $\Delta^*(\cJ) \le \frac{K^2 e(\cJ)}{n} + 1$, $\Delta_2^*(\cJ) \le 1$, and $C_\alpha \subseteq [M_{\mathrm{pal}}]$ ($|C_\alpha| \le \Delta K$), and all $S \subseteq [n]$, $Y \subseteq \binom{[n]}{2}$, $S_{\mathrm{col}} \subseteq B_j$ satisfying $|S| \le \frac{n}{2 s}$, $|S| + |Y| \le \omega^3 e(\cJ)$, $|Y| \le K^2 n$, and $|S_{\mathrm{col}}| \le \min(\frac{1}{4} m_0, \omega^3 e(\cJ))$, there exist $\alpha \in I$ and an injection $\psi' : V(L) \to [n]$ extending $\psi_\alpha$ such that $\psi'(E(L) \setminus E(J)) \subseteq E(G_1)$, $\psi'(V(L) \setminus V(J)) \subseteq V_j \setminus S$, $\binom{\psi'(V(L) \setminus V(J))}{2} \cap Y = \emptyset$, and $\psi'(E(L) \setminus E(J))$ is $\kappa$-rainbow in $B_j \setminus (S_{\mathrm{col}} \cup C_\alpha)$.
+- *($\kappa$-rainbow admissible layer extension)* With probability at least $1 - \frac{1}{2}\exp(-\frac{1}{3}\omega^4)$ over $(G_1, \kappa)$, for every $j \in [s]$, every admissible pair $(J, L)$, every $\kappa$-labelled multiset $\cJ^{\kappa} = \{(\psi_\alpha, C_\alpha) : \alpha \in I\}$ with $C_\alpha \subseteq [M_{\mathrm{pal}}]$ ($|C_\alpha| \le \Delta K$), and all $S \subseteq [n]$, $Y \subseteq \binom{[n]}{2}$, and $S_{\mathrm{col}} \subseteq B_j$ satisfying
+  \begin{gather*}
+    1 \le e(\cJ) \le n, \qquad
+    \Delta^*(\cJ) \le \frac{K^2 e(\cJ)}{n} + 1, \qquad
+    \Delta_2^*(\cJ) \le 1, \\
+    |S| \le \frac{n}{2 s}, \qquad
+    |S| + |Y| \le \omega^3 e(\cJ), \qquad
+    |Y| \le K^2 n, \qquad
+    |S_{\mathrm{col}}| \le \min\!\Bigl(\frac{1}{4} m_0,\; \omega^3 e(\cJ)\Bigr),
+  \end{gather*}
+  there exist $\alpha \in I$ and an injection $\psi' : V(L) \to [n]$ extending $\psi_\alpha$ such that
+  \begin{gather*}
+    \psi'\bigl(E(L) \setminus E(J)\bigr) \subseteq E(G_1), \qquad
+    \psi'\bigl(V(L) \setminus V(J)\bigr) \subseteq V_j \setminus S, \\
+    \binom{\psi'(V(L) \setminus V(J))}{2} \cap Y = \emptyset, \qquad
+    \psi'\bigl(E(L) \setminus E(J)\bigr) \text{ is $\kappa$-rainbow in } B_j \setminus (S_{\mathrm{col}} \cup C_\alpha).
+  \end{gather*}
 
   
-- *(Colour-rooted base extension in exact-palette mode)* In exact-palette mode, with probability at least $1 - \frac{1}{2}\exp(-\frac{1}{3}\omega^4)$ over $(G_1, \chi_Q)$, for every $j \in [s]$, every legal $k$-graph $L$ on $V(L) \subseteq [K]$ with $e(L) \ge 1$, every $e_* \in E(L)$, every nonempty $U_{\mathrm{col}} \subseteq [Q]$ with $1 \le |U_{\mathrm{col}}| \le \delta Q$, and all $S \subseteq [n]$, $Y \subseteq \binom{[n]}{2}$, $S_{\mathrm{col}} \subseteq B_j^{(Q)}$ satisfying $|S| \le \frac{n}{2 s}$, $|S| + |Y| \le \omega^3 |U_{\mathrm{col}}|$, $|Y| \le K^2 n$, and $|S_{\mathrm{col}}| \le \min(\frac{1}{4} m_Q, \omega^3 |U_{\mathrm{col}}|)$, there exists an injection $\psi : V(L) \hookrightarrow V_j \setminus S$ such that $\psi(E(L)) \subseteq E(G_1)$, $\binom{\psi(V(L))}{2} \cap Y = \emptyset$, $\chi_Q(\psi(e_*)) \in U_{\mathrm{col}}$, and $\psi(E(L) \setminus \{e_*\})$ is $\chi_Q$-rainbow in $B_j^{(Q)} \setminus (S_{\mathrm{col}} \cup U_{\mathrm{col}})$.
+- *(Colour-rooted base extension in exact-palette mode)* In exact-palette mode, with probability at least $1 - \frac{1}{2}\exp(-\frac{1}{3}\omega^4)$ over $(G_1, \chi_Q)$, for every $j \in [s]$, every legal $k$-graph $L$ on $V(L) \subseteq [K]$ with $e(L) \ge 1$, every $e_* \in E(L)$, every nonempty $U_{\mathrm{col}} \subseteq [Q]$ with $1 \le |U_{\mathrm{col}}| \le \delta Q$, and all $S \subseteq [n]$, $Y \subseteq \binom{[n]}{2}$, and $S_{\mathrm{col}} \subseteq B_j^{(Q)}$ satisfying
+  \[
+    |S| \le \frac{n}{2 s}, \qquad
+    |S| + |Y| \le \omega^3 |U_{\mathrm{col}}|, \qquad
+    |Y| \le K^2 n, \qquad
+    |S_{\mathrm{col}}| \le \min\!\Bigl(\frac{1}{4} m_Q,\; \omega^3 |U_{\mathrm{col}}|\Bigr),
+  \]
+  there exists an injection $\psi : V(L) \hookrightarrow V_j \setminus S$ such that
+  \begin{gather*}
+    \psi(E(L)) \subseteq E(G_1), \qquad
+    \binom{\psi(V(L))}{2} \cap Y = \emptyset, \\
+    \chi_Q(\psi(e_*)) \in U_{\mathrm{col}}, \qquad
+    \psi\bigl(E(L) \setminus \{e_*\}\bigr) \text{ is $\chi_Q$-rainbow in } B_j^{(Q)} \setminus (S_{\mathrm{col}} \cup U_{\mathrm{col}}).
+  \end{gather*}
 
 **Proof.** 
 In both modes, $R_{\mathrm{real}}^{\kappa} := \{(e, b) \in \binom{[n]}{k} \times [M_{\mathrm{pal}}] : e \in E(G_1),\, \kappa(e) = b\}$ has the law $\{(e, \tilde{\chi}(e)) : e \in \widetilde{G}\}$ for independent $\widetilde{G} \sim V_{\tilde{p}_1}(\binom{[n]}{k})$ ($\tilde{p}_1 := p_1 \frac{M_{\mathrm{pal}}}{Q_{\mathrm{den}}} \in (0, p_1]$) and $\tilde{\chi} \sim \Unif([M_{\mathrm{pal}}])^{\binom{[n]}{k}}$, where $\tilde{p}_1 / M_{\mathrm{pal}} = p_1 / Q_{\mathrm{den}}$.
@@ -664,7 +687,7 @@ In all three cases, $F_\kappa$ lies in at most $K^{K + 3} n^d p_1^{e(F)} \omega^
 \[
   w_{q_2}(\cC') \;\ge\; \frac{e(\cJ)}{2(8 s)^d 4^{r_0} K^{K + 3}}\,\omega^6 \;>\; \omega^4 e(\cJ).
 \]
-Lemmas~(lem:hybrid-dom) and~(lem:small-edge)(c) bound the per-instance failure probability by $e^{-\omega^4 e(\cJ)}$. Union-bounding over $j \in [s]$, $(J, L)$ ($< 2 \cdot 3^K K^{\Delta K}$ pairs), $e = e(\cJ) \in [n]$, $\cJ^{\kappa}$ ($\le n^{(K + 1 + 2\Delta K) e}$), $S \sqcup Y$ ($\le 2 n^{2\omega^3 e}$), and $S_{\mathrm{col}}$ ($\le 2 n^{2\omega^3 e}$) using~(eq:nc1)--(eq:nc2) bounds total failure by $< \frac{1}{2}\exp(-\frac{1}{3}\omega^4)$.
+Lemmas~(lem:hybrid-dom) and~(lem:small-edge)(c) bound the per-instance failure probability by $e^{-\omega^4 e(\cJ)}$. Union-bounding over $j \in [s]$, $(J, L)$ (fewer than $2 \cdot 3^K K^{\Delta K}$ pairs), $a := e(\cJ) \in [n]$, $\cJ^{\kappa}$ (at most $n^{(K + 1 + 2\Delta K) a}$ choices), $S \sqcup Y$ (at most $2 n^{2\omega^3 a}$ choices), and $S_{\mathrm{col}}$ (at most $2 n^{2\omega^3 a}$ choices) using~(eq:nc1)--(eq:nc2) bounds total failure strictly below $\frac{1}{2}\exp(-\frac{1}{3}\omega^4)$.
 
 For~\textup{(b)}, put $d := v(L) \in [k, K]$ and $r_0 := e(L) \in [1, \Delta K]$. As in~\textup{(a)}, the valid pairs $(\psi, \sigma)$ form a set $\Phi_{\mathrm{col}}$ of size at least $\frac{1}{2}(\frac{n}{8 s})^d |U_{\mathrm{col}}| (\frac{m_Q}{4})^{r_0 - 1}$. Set $\cL_{\mathrm{col}} := \{\{(\psi(e), \sigma(e)) : e \in E(L)\} : (\psi, \sigma) \in \Phi_{\mathrm{col}}\}$ and $q_2 := \frac{p_1 / Q}{2 r_0}$.
 
@@ -672,7 +695,7 @@ Fix $F_{\mathrm{col}}$ in a pruned cover $\cC'$ with underlying legal $F$ ($1 \l
 
 If $\Col(F_{\mathrm{col}}) \cap U_{\mathrm{col}} = \emptyset$, then $\sigma$ has at most $|U_{\mathrm{col}}| m_Q^{r_0 - 1 - e(F)}$ completions, so $N(F_{\mathrm{col}}) \le K^K n^{d - v(F)} |U_{\mathrm{col}}| m_Q^{r_0 - 1 - e(F)}$ and hence $q_2^{e(F)} |\Phi_{\mathrm{col}}| / N(F_{\mathrm{col}}) \ge \frac{n}{\omega}(\frac{\omega^8}{4 s \Delta K})^{e(F)} > \omega^4 |U_{\mathrm{col}}|$. If instead $\Col(F_{\mathrm{col}}) \cap U_{\mathrm{col}} \neq \emptyset$, then $\sigma$ has at most $m_Q^{r_0 - e(F)}$ completions, so $N(F_{\mathrm{col}}) \le K^K n^{d - v(F)} m_Q^{r_0 - e(F)}$, and using $\frac{n}{m_Q} \ge \frac{k}{2\Delta}$ yields $q_2^{e(F)} |\Phi_{\mathrm{col}}| / N(F_{\mathrm{col}}) \ge \frac{|U_{\mathrm{col}}|}{\omega}\frac{k}{2\Delta}\frac{\omega^8}{4 s \Delta K} > \omega^4 |U_{\mathrm{col}}|$.
 
-Hence $\tau_{q_2}(\cL_{\mathrm{col}}) > \omega^4 |U_{\mathrm{col}}|$, and Lemmas~(lem:hybrid-dom) and~(lem:small-edge)(c) bound per-instance failure by $e^{-\omega^4 |U_{\mathrm{col}}|}$. Union-bounding over $u := |U_{\mathrm{col}}| \in [1, \lfloor \delta Q \rfloor]$, $j \in [s]$, $L$, $e_* \in E(L)$, $U_{\mathrm{col}}$, $S \sqcup Y$, and $S_{\mathrm{col}}$ bounds total failure by $< \frac{1}{2}\exp(-\frac{1}{3}\omega^4)$.
+Hence $\tau_{q_2}(\cL_{\mathrm{col}}) > \omega^4 |U_{\mathrm{col}}|$, and Lemmas~(lem:hybrid-dom) and~(lem:small-edge)(c) bound per-instance failure by $e^{-\omega^4 |U_{\mathrm{col}}|}$. Union-bounding over $u := |U_{\mathrm{col}}| \in [1, \lfloor \delta Q \rfloor]$, $j \in [s]$, $L$, $e_* \in E(L)$, $U_{\mathrm{col}}$, $S \sqcup Y$, and $S_{\mathrm{col}}$ bounds total failure strictly below $\frac{1}{2}\exp(-\frac{1}{3}\omega^4)$.
 
 We now assemble the layered extensions of Lemma~(lem:layer-ext) across $s$ disjoint slices to prove Proposition~(prop:lemmaA).
 
@@ -701,11 +724,11 @@ Simply taking the union of all $\cF_r$ can fail because later rounds $i > r$ onl
 \[
   \cF_r' \;:=\; \bigl\{\psi \in \cF_r^{\mathrm{vert}} : \psi(1) \notin U_{>r}\bigr\} \;\sqcup\; \bigl\{\psi \in \cF_r^{\mathrm{col}} : \chi_Q(\psi(e_*)) \notin C_{>r}\bigr\}.
 \]
-The family $\cF' = \{\psi_1, \dots, \psi_\ell\}$ ($\ell \le M_0 \le L$) consists of pairwise vertex-disjoint and $\kappa$-disjoint $\kappa$-rainbow copies of $J$ in $G_1$ such that every vertex in $X_{\mathrm{vert}}$ lies in $\bigcup_{a=1}^\ell \psi_a(T_{t-1})$ (as $\psi'(T_t \setminus T_{t-1}) \cap X_{\mathrm{vert}} = \emptyset$) and every colour in $X_{\mathrm{col}}$ lies in $\bigcup_{a=1}^\ell \kappa(\psi_a(E(J)))$. Putting $W := W_1 \sqcup \dots \sqcup W_\ell$ and $\phi_0|_{W_a} := \psi_a \circ \tau_a^{-1}$ completes the proof, since $N_H[T_{t-1}] \subseteq T_t$ gives $T_{t-1} \subseteq (T_t)_\bullet$ and pairwise distance $d_H(W_a, W_b) \ge D \ge 2$ splits $E(H[W]) = \bigsqcup_a E(H[W_a])$ and $W_\bullet = \bigsqcup_a (W_a)_\bullet$.
+The union $\cF' := \bigsqcup_{r=1}^s \cF_r' = \{\psi_1, \dots, \psi_\ell\}$ ($\ell \le M_0 \le L$) consists of pairwise vertex-disjoint and $\kappa$-disjoint $\kappa$-rainbow copies of $J$ in $G_1$ such that every vertex in $X_{\mathrm{vert}}$ lies in $\bigcup_{a=1}^\ell \psi_a(T_{t-1})$ (as $\psi'(T_t \setminus T_{t-1}) \cap X_{\mathrm{vert}} = \emptyset$) and every colour in $X_{\mathrm{col}}$ lies in $\bigcup_{a=1}^\ell \kappa(\psi_a(E(J)))$. Putting $W := W_1 \sqcup \dots \sqcup W_\ell$ and $\phi_0|_{W_a} := \psi_a \circ \tau_a^{-1}$ completes the proof, since $N_H[T_{t-1}] \subseteq T_t$ gives $T_{t-1} \subseteq (T_t)_\bullet$ and pairwise distance $d_H(W_a, W_b) \ge D \ge 2$ splits $E(H[W]) = \bigsqcup_a E(H[W_a])$ and $W_\bullet = \bigsqcup_a (W_a)_\bullet$.
 
 ## Deterministic Cover-Weight Lower Bounds
 
-Given $\cR_1 = \bigl(E(G_1), (U_e)_{e \in E(G_1)}\bigr)$, put $E_0 := \binom{[n]}{k} \setminus E(G_1)$. For $H \in \cH_n^{(k)}(\Delta, \varepsilon', p_1)$, define the two single-valued residual rainbow hypergraphs:
+Given $\cR_1 = \bigl(E(G_1), (U_e)_{e \in E(G_1)}\bigr)$, put $E_0 := \binom{[n]}{k} \setminus E(G_1)$. The two modes below differ in the codomain available to the Round-2 colour injection $\sigma$: in dense $Q$-independent mode, Round-1 edges lie in the reserved label strip $(0, \gamma_{\mathrm{res}}]$ while Round-2 slots sit in the disjoint interval $(\gamma_{\mathrm{res}} + 1/Q_{\min}, 1)$, so $\sigma$ maps freely into the full slot palette $[Q_0']$; in exact-palette dual mode, both rounds share $[Q]$, so $\sigma$ must explicitly exclude the Round-1 colours $\chi_Q(\phi(E(H)) \cap E(G_1))$. For $H \in \cH_n^{(k)}(\Delta, \varepsilon', p_1)$, we accordingly define the two single-valued residual rainbow hypergraphs:
 
   
 - *Dense $Q$-independent mode* ($e(H) > \frac{n}{4k}$, integer $Q_0' \ge (1 + \omega^{-3/4}) e(H)$):
@@ -739,9 +762,9 @@ Set $(Q_{\mathrm{tot}}, W_{\mathrm{cov}}) := (Q_0', \frac{2}{k}\delta n)$ in~\te
 \]
 Using $t 2^{-t} \le \frac{1}{2}$ for all $t \ge 1$, we have $|X_{\mathrm{vert}}| \le \frac{k}{2} w_{q_{\mathrm{col}}}(\cC^*) < \frac{k}{2} W_{\mathrm{cov}}$, which is $< \delta n$ in~\textup{(a)} and $< \delta m$ in~\textup{(b)}.
 
-In~\textup{(a)}, choose a $(K, D)$-suitable $W \subseteq V(H)$ ($|W| < K\delta n$) and $\phi_0 : W \hookrightarrow [n]$ with $\phi_0(H[W]) \subseteq G_1$ $\beta$-rainbow in $[M_{\mathrm{bin}}]$ and $X_{\mathrm{vert}} \subseteq \phi_0(W_\bullet)$. Since $Q_0' - e(H) \ge 2$ by~(eq:nc3), put $T_{\mathrm{col}} := \frac{W_{\mathrm{cov}}}{Q_0' - e(H)} < 1$ and $X_{\mathrm{col}}^{(2)} := \{c \in [Q_0'] : w_{q_{\mathrm{col}}/2}(\cC_c) \ge T_{\mathrm{col}}\}$, which has size $< \frac{1}{2}(Q_0' - e(H))$, and set $P' := [Q_0'] \setminus X_{\mathrm{col}}^{(2)}$.
+In~\textup{(a)}, choose a $(K, D)$-suitable $W \subseteq V(H)$ ($|W| < K\delta n$) and $\phi_0 : W \hookrightarrow [n]$ such that $\phi_0(H[W]) \subseteq G_1$ is $\beta$-rainbow in $[M_{\mathrm{bin}}]$ and $X_{\mathrm{vert}} \subseteq \phi_0(W_\bullet)$. Since $Q_0' - e(H) \ge 2$ by~(eq:nc3), put $T_{\mathrm{col}} := \frac{W_{\mathrm{cov}}}{Q_0' - e(H)} < 1$ and $X_{\mathrm{col}}^{(2)} := \{c \in [Q_0'] : w_{q_{\mathrm{col}}/2}(\cC_c) \ge T_{\mathrm{col}}\}$, which has size $< \frac{1}{2}(Q_0' - e(H))$, and set $P' := [Q_0'] \setminus X_{\mathrm{col}}^{(2)}$.
 
-In~\textup{(b)}, set $X_{\mathrm{col}} := \{c \in [Q] : w_{q_{\mathrm{col}}/2}(\cC_c) \ge 1\}$, which satisfies $|X_{\mathrm{col}}| \le \frac{1}{2} w_{q_{\mathrm{col}}}(\cC^*) < \delta m$. Choose a $(K, D)$-suitable $W \subseteq V(H)$ ($|W| < 2 K\delta m < \Delta K\delta n$) and $\phi_0 : W \hookrightarrow [n]$ with $\phi_0(H[W]) \subseteq G_1$ $\chi_Q$-rainbow, $X_{\mathrm{vert}} \subseteq \phi_0(W_\bullet)$, and $X_{\mathrm{col}} \subseteq C_1 := \chi_Q(\phi_0(E(H[W])))$ (note $|C_1| \le \Delta |W| < \frac{1}{4} m \le \frac{1}{4} Q$), and set $P' := [Q] \setminus C_1$.
+In~\textup{(b)}, set $X_{\mathrm{col}} := \{c \in [Q] : w_{q_{\mathrm{col}}/2}(\cC_c) \ge 1\}$, which satisfies $|X_{\mathrm{col}}| \le \frac{1}{2} w_{q_{\mathrm{col}}}(\cC^*) < \delta m$. Choose a $(K, D)$-suitable $W \subseteq V(H)$ ($|W| < 2 K\delta m < \Delta K\delta n$) and $\phi_0 : W \hookrightarrow [n]$ such that $\phi_0(H[W]) \subseteq G_1$ is $\chi_Q$-rainbow, $X_{\mathrm{vert}} \subseteq \phi_0(W_\bullet)$, and $X_{\mathrm{col}} \subseteq C_1 := \chi_Q(\phi_0(E(H[W])))$ (note $|C_1| \le \Delta |W| < \frac{1}{4} m \le \frac{1}{4} Q$), and set $P' := [Q] \setminus C_1$.
 
 In both modes, let $U := V(H) \setminus W$, $V := [n] \setminus \phi_0(W)$ ($n' := |U| = |V| \ge n/2$), $E_{\mathrm{rem}} := E(H) \setminus E(H[W])$ ($e_{\mathrm{rem}} := |E_{\mathrm{rem}}| \ge 4$), and $Q' := |P'| \ge \max(e_{\mathrm{rem}}, 4)$ with $Q' > \frac{1}{2} Q_{\mathrm{tot}}$. Because $d_H(W_a, W_b) \ge D \ge 2$ implies $W_\bullet = \bigsqcup_a (W_a)_\bullet$ and $\partial W = \bigsqcup_a \partial W_a$, we have $(V \cup \phi_0(\partial W)) \cap X_{\mathrm{vert}} = \emptyset$, and $w_{q_{\mathrm{col}}/2}(\cC_c) < 1$ for every $c \in P'$.
 
@@ -764,7 +787,7 @@ Since $1 - x \ge 4^{-x}$ on $[0, 1/2]$, Lemma~(lem:prod-lll)(b) yields a contrad
 \end{align*}
 (for $z \in U$, $w \in V$, $e \in E_{\mathrm{rem}}$, and $c \in P'$) are all strictly below $\frac{1}{4}$.
 
-*Cover events $\cT_{\mathrm{cov*}$.} Fix $\tau = (B, C, \psi) \in \cT_{\mathrm{cov}}$ and write $\nu := \nu_\tau$ and $t := t_\tau$. Let $u := u_W(B) = u_{\phi_0(W)}(C)$ be the number of $2$-section components disjoint from $W$ (resp.\ $\phi_0(W)$). Growing each component $D$ ($e(D) = t_0$) of $C_{\mathrm{gr}}$ from a pinned root along bridging edges gives at most $(\Delta(k - 1)!)^{t_0}$ injective homomorphisms $D \hookrightarrow H$, so $\#\{(B, \psi) : (B, C, \psi) \in \cT_{\mathrm{cov}}\} \le n^u (\Delta(k - 1)!)^t$ (and $n^{u - 1}(\Delta(k - 1)!)^t$ when $\psi(z) = w$ is pinned in an unrooted component).
+*Cover events $\cT_{\mathrm{cov*}$.} Fix $\tau = (B, C, \psi) \in \cT_{\mathrm{cov}}$ and write $\nu := \nu_\tau$ and $t := t_\tau$. Let $u := u_W(B) = u_{\phi_0(W)}(C)$ be the number of $2$-section components disjoint from $W$ (resp.\ $\phi_0(W)$). Growing each component $D_0$ ($e(D_0) = t_0$) of $C_{\mathrm{gr}}$ from a pinned root along bridging edges gives at most $(\Delta(k - 1)!)^{t_0}$ injective homomorphisms $D_0 \hookrightarrow H$, so $\#\{(B, \psi) : (B, C, \psi) \in \cT_{\mathrm{cov}}\} \le n^u (\Delta(k - 1)!)^t$ (and $n^{u - 1}(\Delta(k - 1)!)^t$ when $\psi(z) = w$ is pinned in an unrooted component).
 
 Factoring over $2$-section components $B_i$ of $B$ with $p_1 = \omega^6 q$: if $V(B_i) \cap W = \emptyset$, then $n^{\tv(B_i)} q^{e(B_i)} \ge \omega^{2 e(B_i)} n$; if $B_i$ meets one $W_j$, suitability gives $n^{\tv(B_i)} q^{e(B_i)} \ge \omega^{e(B_i)}$; if $B_i$ meets $s_i \ge 2$ parts $W_{j_a}$, edge-disjoint distance shells give $e(B_i) \ge s_i \lfloor D/2 \rfloor \ge K s_i / \varepsilon'$, so $\omega^{e(B_i)} \ge n^{K s_i}$ and again $n^{\tv(B_i)} q^{e(B_i)} \ge \omega^{e(B_i)}$. Multiplying across components yields $n^\nu q^t \ge \omega^t n^u$, whence
 \begin{equation}
@@ -778,7 +801,7 @@ For $z \in U$, let $B_1$ be the $2$-section component of $B$ containing $z$. Com
 
 In total, $\max(\Sigma_U, \Sigma_V, \Sigma_E, \Sigma_P) < 0.022 < \frac{1}{4}$, contradicting Lemma~(lem:prod-lll)(b).
 
-When the active vertex set of $H$ leaves a constant fraction of the host uncovered, we can delete heavy host vertices directly without Round-1 pre-embedding. The next bound drives both the sparse/half-active regimes of Theorem~(thm:rainbow) and the induced-host pattern universality of Theorem~(thm:transversal)(b).
+When the active vertex set of $H$ leaves a constant fraction of the host uncovered, we can delete heavy host vertices directly without Round-1 pre-embedding. In the rainbow part~\textup{(b)}, because there is also no Round-1 colour absorption, heavy colours must instead be deleted directly from the palette surplus $Q_0' - e(H) \ge \frac{1}{2}\omega^{-2} e(H)$, raising the per-colour deletion threshold $T_{\mathrm{col}}$ to $O(\omega n / e(H))$; the edge-rooted count cancels the ratio $e(H)/n$, and raising the density hypothesis from $\omega^{e(F)}$ in~\textup{(a)} to $\omega^{3 e(F)}$ in~\textup{(b)} absorbs the remaining $\omega$ factor. The next bound drives the sparse and half-active regimes of Theorem~(thm:rainbow).
 
 **Proposition (Un-pre-embedded optimal-palette cover bound on host subsets).** 
 Let $k \ge 3$, $\Delta \ge 1$, $\alpha, \eta \in (0, 1]$, $\omega \ge \max\bigl(\frac{2}{\alpha\eta},\, \frac{400\Delta(k - 1)! 11^{k + 1}}{\alpha^k}\bigr)$, $\delta := \omega^{-1}$, and $\alpha n \ge 23$. Let $U_{\mathrm{host}} \subseteq [n]$ have $|U_{\mathrm{host}}| \ge \alpha n$, put $E_0 := \binom{U_{\mathrm{host}}}{k}$, and let $H$ be a $k$-graph with $\Delta(H) \le \Delta$, $e(H) \ge 1$, and isolate-free vertex set $U := U(H)$ of size $|U| \le (1 - \eta)|U_{\mathrm{host}}|$.
@@ -845,7 +868,7 @@ By Proposition~(prop:lemmaA) and Lemma~(lem:chernoff) (using~(eq:nc2) for $k\ln 
 
 For the dense $Q$-independent copy ($e(H) > \frac{n}{4 k}$), put $Q_0'(H) := \lceil (1 + \omega^{-3/4}) e(H) \rceil$ and $Q_{\min}(H) := \lceil (1 + \omega^{-1/2}) e(H) \rceil > Q_{\mathrm{base}}$. If $\emptyset \in \cF_{H, Q_0'(H)}^{\mathrm{rbw}}(\cR_1)$, then $G_1$ already contains a $\beta$-rainbow spanning copy $\phi_H(H) \subseteq G_1$ with pairwise label separation exceeding $1/Q_{\mathrm{base}} > 1/Q_{\min}(H)$.
 
-Otherwise, Proposition~(prop:lemmaB)(a) ($\tau_{q_{\mathrm{col}}} \ge \frac{2}{k}\delta n$), Lemma~(lem:slot-sep) ($\gamma = \omega^{-3/4}$, $\alpha_{\mathrm{slot}} > \frac{1}{3}\omega^{-1/2}$, $p_{\mathrm{col}}' > \frac{1}{3}\omega^{11/2} q_{\mathrm{col}}$; cross-pairs between Round-1 edges in $(0, \omega^{-3/4}]$ and Round-2 edges in $(\omega^{-3/4} + 1/Q_{\min}(H), 1)$ automatically have separation exceeding $1/Q_{\min}(H)$), Lemma~(lem:hybrid-dom), Theorem~(thm:cover), and a union bound over $< e^{\Delta n\ln n}$ hypergraphs $H$ bound conditional failure by $\exp\bigl(-\frac{2}{9 k} n \omega^{9/2}\bigr)$.
+Otherwise, Proposition~(prop:lemmaB)(a) ($\tau_{q_{\mathrm{col}}} \ge \frac{2}{k}\delta n$), Lemma~(lem:slot-sep) ($\gamma = \omega^{-3/4}$, $\alpha_{\mathrm{slot}} > \frac{1}{3}\omega^{-1/2}$, $p_{\mathrm{col}}' > \frac{1}{3}\omega^{11/2} q_{\mathrm{col}}$; cross-pairs between Round-1 edges in $(0, \omega^{-3/4}]$ and Round-2 edges in $(\omega^{-3/4} + 1/Q_{\min}(H), 1)$ automatically have separation exceeding $1/Q_{\min}(H)$), Lemma~(lem:hybrid-dom), Theorem~(thm:cover), and a union bound over fewer than $e^{\Delta n\ln n}$ hypergraphs $H$ bound conditional failure by $\exp\bigl(-\frac{2}{9 k} n \omega^{9/2}\bigr)$.
 
 For the exact-palette copy ($m := e(H) > \omega^2$ and integer $Q \in [m, Q_{\min}(H; n, \delta_0)) \subseteq (\omega^2, 2\Delta n / k]$), assume $\emptyset \notin \cF_{H, Q}^{\mathrm{ex}}(\cR_1)$. Then Proposition~(prop:lemmaB)(b) ($\tau_{q_{\mathrm{col}}} \ge \frac{2}{k}\delta m$), Lemma~(lem:hybrid-dom) on $(G_2, \chi_Q|_{E_0})$, and Theorem~(thm:cover) ($p_{\mathrm{col}} = p_2(n)/Q > \omega^6 q_{\mathrm{col}}$) bound per-$(H, Q)$ conditional failure by $\exp\bigl(-\frac{4}{3 k}\omega^5 m\bigr)$.
 
@@ -861,7 +884,9 @@ Summing all failure probabilities yields
 \end{align*}
 Together, Branches~1 and~2 establish parts~\textup{(a)}--\textup{(c)} simultaneously on the complementary event.
 
-*Sharp $\eta$-clause.* Finally, set $\varepsilon_1 := \min(\varepsilon, 1/\lambda)$, fix $\eta \in (0, \varepsilon_1)$, put $\eta_0 := \min(\eta, 1)$, $\omega_\eta := n^{\eta_0 / 5}$, and $p_\#(n) := \frac{1}{2} n^{-1/\lambda + \varepsilon_1} \in (0, \frac{1}{2}]$. Take $n \ge n_{\mathrm{pres}}(k, \Delta, \eta_0) := \max\bigl(23,\, \lceil \Omega_{\mathrm{pres}}^{5 / \eta_0} \rceil\bigr)$ with
+*Sharp $\eta$-clause.* The pattern range $1 \le Q \le n^{8\delta_0}$ in part~\textup{(c)} lives on the unified two-round event with the $\eta$-independent threshold $n_*$, where $\delta_0 = \varepsilon_0 / 20$ is constrained by the two-round density budget. To recover the sharp slack exponent $\varepsilon_1 - \eta$ in the trailing ``Moreover'' clause (at an $\eta$-dependent threshold $n_{\mathrm{pres}}$), we bypass the two-round budget via the single-round Proposition~(prop:unpre)(a) applied directly to a thinned copy of $G$.
+
+Specifically, set $\varepsilon_1 := \min(\varepsilon, 1/\lambda)$, fix $\eta \in (0, \varepsilon_1)$, put $\eta_0 := \min(\eta, 1)$, $\omega_\eta := n^{\eta_0 / 5}$, and $p_\#(n) := \frac{1}{2} n^{-1/\lambda + \varepsilon_1} \in (0, \frac{1}{2}]$. Take $n \ge n_{\mathrm{pres}}(k, \Delta, \eta_0) := \max\bigl(23,\, \lceil \Omega_{\mathrm{pres}}^{5 / \eta_0} \rceil\bigr)$ with
 \[
   \Omega_{\mathrm{pres}}(k, \Delta, \eta_0) \;:=\; \max\!\left(400\Delta(k - 1)! 11^{k + 1},\;\; \frac{50 C_0(k + 2)}{\eta_0^2 e^2},\;\; \frac{15 k(\Delta + k)}{2\eta_0 e}\right),
 \]
@@ -869,11 +894,9 @@ so that $\omega_\eta^3 \ge 2 C_0(k + 2)(\ln n)^2$ and $(\Delta + 1)\ln n < (\Del
 
 Likewise, when $\eta < \varepsilon_1 / 2$ and $1 \le m \le \min\bigl(\frac{n}{2 k}, n^{\varepsilon_1 / 2 - \eta}\bigr)$, applying Lemma~(lem:slot-sep)(c) ($p_{\mathrm{col}}' = \frac{p_\#(n)}{m^2}$, $q_{\mathrm{col}} := \frac{p_{\mathrm{col}}'}{\omega_\eta^3}$), Proposition~(prop:unpre)(a), Lemma~(lem:hybrid-dom), and Theorem~(thm:cover) gives the same bound with separation exceeding $\frac{1}{m}$. Jointly union-bounding both branches over fewer than $e^{(\Delta + 1) n\ln n}$ instances gives failure at most $\exp\bigl(-\frac{2}{3 k} n^{1 + 2\eta_0 / 5}\bigr)$.
 
-## Proof of Transversal and Pattern Universality
+## Proof of Transversal Spanning Universality
 
-### Exact-Size Spanning Transversal Universality
-
-**Proof (Proof of Theorem~(thm:transversal)(a)).** 
+**Proof (Proof of Theorem~(thm:transversal)).** 
 If $0 < \lambda < \frac{1}{k - 1}$, then every $H \in \cU_n^{(k)}(\Delta, \lambda)$ has $e(H) = 0$ (since any single $k$-edge has $1$-density $\frac{1}{k - 1}$) and the statement is vacuous. Assume $\lambda \ge \frac{1}{k - 1}$ and put $p_0 := \min\bigl(1,\, \frac{2}{Q} n^{-1/\lambda + \varepsilon}\bigr)$.
 
 *Exact $S_Q$-symmetry coupling.* Couple $G_c \supseteq G_c' \sim G^{(k)}(n, p_0)$ independently across $c \in [Q]$, and define the union hypergraph $\widetilde{G} := \bigcup_{c=1}^Q G_c'$. Independently for each $e \in \binom{[n]}{k}$, put $S_e := \{c \in [Q] : e \in E(G_c')\}$, draw
@@ -901,46 +924,6 @@ Write $n = q v^* + r$ with $q = \lfloor n / v^* \rfloor \ge 1$ and $0 \le r < v^
   \PP(H_n^* \subseteq G_\cup) \;\le\; 2\,\PP\bigl(x \text{ lies in a copy of } F^* \text{ in } G_\cup\bigr) \;\le\; 2 v^* n^{v^* - 1} p_\cup^{e^*} \;\le\; 2 v^*\bigl(n^{1/\lambda}\, Q p_0\bigr)^{e^*}. \qedhere
 \]
 
-### Stretched-Exponential Induced-Host Pattern Universality and Harris Ceilings
-
-**Proof (Proof of Theorem~(thm:transversal)(b)).** 
-If $0 < \lambda < \frac{1}{k - 1}$, then every $H$ has $e(H) = 0$ (since any single $k$-edge has $1$-density $\frac{1}{k - 1}$) and the claim is vacuous. Assume $\lambda \ge \frac{1}{k - 1}$. Set $\varepsilon' := 2\delta_0 = \frac{1}{10}\min\bigl(\varepsilon, \frac{1}{2\lambda}, \frac{1}{2}\bigr) \in (0, \frac{1}{20}]$, $\omega := n^{\varepsilon'} = n^{2\delta_0}$, $\delta := \omega^{-1}$, $p_*(n) := n^{-1/\lambda + 10\varepsilon'} \in (0, 1)$ (so $p_*(n) \le \min(1, n^{-1/\lambda + \varepsilon})$), and $q_{\mathrm{col}} := n^{-1/\lambda + \varepsilon'}$. Define
-\[
-  n_{\mathrm{res}}(k, \Delta, \lambda, \varepsilon, \alpha, \eta) \;:=\; \max\!\left(n_{\mathrm{thm}},\;\; \left\lceil \left(\frac{3 k(2\Delta + 3)}{\varepsilon' e}\right)^{1 / (2\varepsilon')} \right\rceil,\;\; \left\lceil \Omega_{\mathrm{res}}^{1 / \varepsilon'} \right\rceil\right),
-\]
-where $n_{\mathrm{thm}}$ is from~(eq:nthm) and
-\[
-  \Omega_{\mathrm{res}} \;:=\; \max\!\left(\frac{2}{\alpha\eta},\;\; \frac{23}{\alpha},\;\; \frac{2 k}{\alpha(1 - \eta)},\;\; \frac{400\Delta(k - 1)! 11^{k + 1}}{\alpha^k},\;\; 200\right).
-\]
-Take $n \ge n_{\mathrm{res}}$; then $\alpha n \ge 23$, $m' := \lfloor (1 - \eta)|U_{\mathrm{host}}| \rfloor \ge k$, $\omega > 6\Delta$, and $(2\Delta + 3)\ln n \le \frac{1}{6 k}\omega^4 < \frac{1}{6 k}\omega^8$.
-
-*Sufficiency.* Couple $G_c \supseteq G_c^* \sim G^{(k)}(n, p_*)$ independently across $c \in [Q]$. Fix a host subset $U_{\mathrm{host}} \subseteq [n]$ with $|U_{\mathrm{host}}| \ge \alpha n$, set $E_0 := \binom{U_{\mathrm{host}}}{k}$ and $m' := \lfloor (1 - \eta)|U_{\mathrm{host}}| \rfloor$. Every $k$-graph $H$ on at most $(1 - \eta)|U_{\mathrm{host}}|$ vertices is isomorphic (after padding with isolated vertices) to a $k$-graph on $[m']$ with the same $\Delta(H)$, $m_1(H)$, and $E(H)$. Assume $e(H) \ge 1$ ($e(H) = 0$ is vacuous) and fix any map $\pi : E(H) \to [Q]$.
-
-Work on the active product ground set $V_0' := E_0 \times \pi(E(H))$. Since $e(H) \le \frac{\Delta}{k} m' \le \frac{\Delta}{k} n < n^2$, we have $|V_0'| \le \binom{n}{k} e(H) < n^{k + 2}$ independently of $Q$. Because $G_1^*, \dots, G_Q^*$ are mutually independent $G^{(k)}(n, p_*)$, the random set $\{(f, c) \in V_0' : f \in E(G_c^*)\}$ has the exact product law $V_{p_*}(V_0')$ without even invoking Lemma~(lem:hybrid-dom).
-
-Since $m_1(H) \le \lambda$, every nonempty $F \subseteq H$ satisfies $v(F) - 1 \ge e(F)/\lambda$, so $n^{v(F) - 1} q_{\mathrm{col}}^{e(F)} \ge n^{\varepsilon' e(F)} = \omega^{e(F)}$. Proposition~(prop:unpre)(a) therefore gives $\tau_{q_{\mathrm{col}}}(\cF_{H, \pi}(U_{\mathrm{host}})) \ge \frac{2}{k}\delta n = \frac{2}{k}\omega^{-1} n$. Furthermore, $p_* / q_{\mathrm{col}} = \omega^9 > \frac{1}{4}\omega^5 \ge 2 C_0(k + 2)(\ln n)^2 > C_0(\ln N_{\mathrm{cc}})\ln(e r_0)$ since $n \ge n_{\mathrm{thm}}$. Applying Theorem~(thm:cover) to $\cF_{H, \pi}(U_{\mathrm{host}})$ on $V_0'$ bounds the failure probability for a single triple $(U_{\mathrm{host}}, H, \pi)$ by
-\[
-  \PP\bigl(\text{fail}_{U_{\mathrm{host}}, H, \pi}\bigr) \;\le\; \exp\!\left(-\frac{2 p_*}{3 q_{\mathrm{col}}}\,\tau_{q_{\mathrm{col}}}\right) \;\le\; \exp\!\left(-\frac{4}{3 k}\,n \omega^8\right).
-\]
-Now union-bound over at most $2^n \le e^n$ subsets $U_{\mathrm{host}} \subseteq [n]$, at most $\sum_{e=1}^{\lfloor \Delta n / k \rfloor} \binom{\binom{n}{k}}{e} < e^{\Delta n\ln n}$ hypergraphs $H$ on $[m']$ with $\Delta(H) \le \Delta$, and at most $Q^{e(H)} \le Q^{\Delta n / k} \le \exp\bigl(\frac{\Delta}{k} n \omega^7\bigr)$ patterns $\pi : E(H) \to [Q]$. Because $\frac{\Delta}{k}\omega^7 < \frac{1}{6 k}\omega^8$ (as $\omega > 6\Delta$) and $1 + \Delta\ln n < (2\Delta + 3)\ln n \le \frac{1}{6 k}\omega^8$, the total failure probability is at most
-\[
-  \exp\!\left(n + \Delta n\ln n + \frac{\Delta}{k} n \omega^7 - \frac{4}{3 k} n \omega^8\right) \;\le\; \exp\!\left(-\frac{1}{k}\, n \omega^8\right) \;=\; \exp\!\left(-\frac{1}{k}\, n^{1 + 16\delta_0}\right).
-\]
-
-*Matching converses and Harris $Q$-ceilings.* Let $F^*$ be any $1$-balanced finite $k$-graph ($v^* := v(F^*) \ge k$, $e^* := e(F^*) \ge 1$, $\Delta(F^*) \le \Delta$, $\lambda = m_1(F^*) = \frac{e^*}{v^* - 1}$) and set $p_1 = \dots = p_Q = p$.
-
-For~\textup{(i)}, let $m := \lfloor (1 - \eta) n \rfloor$ and take the admissible almost-spanning witness $H_m^* := \lfloor m / v^* \rfloor F^* \sqcup \overline{K}_{m \bmod v^*}$ on $U_{\mathrm{host}} = [n]$ under $\pi \equiv 1$. For every $n \ge 2 v^* / (1 - \eta)$, any copy of $H_m^*$ in $G_1$ contains $q' := \lfloor m / v^* \rfloor \ge \frac{1 - \eta}{2 v^*} n$ vertex-disjoint copies of $F^*$, whereas the expected total number of copies of $F^*$ in $G_1$ is at most $n^{v^*} p^{e^*} = n\bigl(n^{1/\lambda} p\bigr)^{e^*}$. By Markov's inequality, $\PP(H_m^* \subseteq G_1) \le \frac{2 v^*}{1 - \eta}\bigl(n^{1/\lambda} p\bigr)^{e^*} \to 0$ whenever $p = o(n^{-1/\lambda})$, proving~\textup{(i)}.
-
-For~\textup{(ii)} and~\textup{(iii)}, assume $p = n^{-1/\lambda + \varepsilon}$ with $0 < \varepsilon < 1/e^*$. Since $e^*/\lambda = v^* - 1$, $e^*\varepsilon < 1$, and $v^* \ge k \ge 3$, we have $p^{e^*} = n^{-(v^* - 1) + e^*\varepsilon} < n^{-(v^* - 2)} \le n^{-1} \le \frac{1}{2}$ for all $n \ge 2$. By Harris's inequality for decreasing events under product $\mathrm{Bernoulli}(p)$ measure and $1 - x \ge e^{-2x}$ on $[0, 1/2]$, for any finite collection $\cK$ of copies of $F^*$ in $K_n^{(k)}$,
-\begin{equation}
-  \PP\!\left(\bigcap_{K \in \cK} \{K \nsubseteq G_c\}\right) \;\ge\; \bigl(1 - p^{e^*}\bigr)^{|\cK|} \;\ge\; \exp\!\bigl(-2 |\cK| p^{e^*}\bigr).
-\end{equation}
-Taking $\cK$ to be all copies of $F^*$ in $K_n^{(k)}$ ($|\cK| \le n^{v^*}$, so $|\cK| p^{e^*} \le n^{1 + e^*\varepsilon}$) yields $\PP(F^* \nsubseteq G_c) \ge e^{-2 n^{1 + e^*\varepsilon}}$ by~(eq:harris). For $Q \ge \exp(3 n^{1 + e^*\varepsilon})$, independence of $G_1, \dots, G_Q$ gives $\PP(F^* \subseteq G_c \text{ for all } c \in [Q]) \le \bigl(1 - e^{-2 n^{1 + e^*\varepsilon}}\bigr)^Q \le \exp\bigl(-e^{n^{1 + e^*\varepsilon}}\bigr) = o(1)$, proving~\textup{(ii)}.
-
-Taking $\cK$ in~(eq:harris) to be all copies of $F^*$ meeting $X_0 := \{1, \dots, v^*\}$ (so $|\cK| \le (v^*)^2 n^{v^* - 1}$ and $|\cK| p^{e^*} \le (v^*)^2 n^{e^*\varepsilon}$) yields $\PP(\text{no } F^* \text{ in } G_c \text{ meets } X_0) \ge \exp\bigl(-2(v^*)^2 n^{e^*\varepsilon}\bigr)$. For $Q \ge \exp\bigl(3(v^*)^2 n^{e^*\varepsilon}\bigr)$, a.a.s.\ some $G_c$ has no copy of $F^*$ meeting $X_0$, forbidding $H_n^* \subseteq G_c$ by the pigeonhole principle (as $H_n^*$ has $n \bmod v^* < |X_0|$ isolated vertices).
-
-Finally, for the $o(n)$-deletion spanning breakdown at $\pi \equiv 1$, the expected number of copies of $F^*$ in $G_1$ meeting $X_0$ is at most $(v^*)^2 n^{v^* - 1} p^{e^*} = (v^*)^2 n^{e^*\varepsilon}$. By Markov's inequality, a.a.s.\ at most $(v^*)^2 n^{e^*\varepsilon}\ln n = o(n)$ copies of $F^*$ in $G_1$ meet $X_0$, and a.a.s.\ $X_0$ spans no copy of $F^*$ (probability $\le v^*!\, p^{e^*} = o(1)$). Deleting one vertex outside $X_0$ from each hitting copy leaves a host $U_{\mathrm{host}} \supseteq X_0$ of size $m = n - o(n)$ in which no vertex of $X_0$ lies in a copy of $F^*$, forbidding $H_m^* \subseteq G_1[U_{\mathrm{host}}]$ by the pigeonhole principle. This proves~\textup{(iii)}.
-
 ## Verification and Acknowledgments
 
 The language model Gemini 4 Neon did the heavy lifting on both the proof and the prose; the author claims no mastery of the subject.
@@ -966,10 +949,6 @@ Discrete Appl.\ Math.\ **30** (1991), no.~2--3, 151--154.
 - **[FerberNenadovPeter2016]** A.~Ferber, R.~Nenadov, and U.~Peter,
 *Universality of random graphs and rainbow embedding*,
 Random Structures \& Algorithms **48** (2016), no.~3, 546--564, [arXiv:1311.7063](https://arxiv.org/abs/1311.7063).
-
-- **[Harris1960]** T.~E.~Harris,
-*A lower bound for the critical probability in a certain percolation process*,
-Proc.\ Cambridge Philos.\ Soc.\ **56** (1960), 13--20, [doi:10.1017/S0305004100034241](https://doi.org/10.1017/S0305004100034241).
 
 - **[JoosKim2020]** F.~Joos and J.~Kim,
 *On a rainbow version of Dirac's theorem*,
