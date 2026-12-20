@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this work or its formalization, please cite it as below."
+title: "Exact-Palette Rainbow and Transversal Spanning Universality in Random Hypergraphs"
+version: "1.0.0"
+type: software
+authors:
+  - given-names: "Linh V. H."
+    family-names: "Le"
+    orcid: "https://orcid.org/0009-0009-4743-5806"
+abstract: "For fixed integers k >= 3 and Delta >= 1 and reals lambda > 0 and epsilon > 0, let G G^(k)(n, p(n)) be the binomial random k-uniform hypergraph with p(n) >= min(1, n^(-1/lambda + epsilon)), endowed with independent uniform edge labels U_e in [0, 1] inducing uniform Q-colourings chi_Q(e) = ceil(Q U_e). We prove that asymptotically almost surely, simultaneously for every n-vertex k-graph H with maximum degree at most Delta and 1-density at most lambda and every integer Q >= max(1, e(H)), (G, chi_Q) contains a rainbow spanning copy of H, reaching the exact zero-surplus palette Q = e(H). We also establish spanning transversal universality for independent collections (G_1, ..., G_Q) at the optimal density Q^(-1) n^(-1/lambda + o(1)) and stretched-exponential induced-host pattern universality up to Q <= exp(n^(14 delta_0)), matched by Harris-inequality converses. The self-contained proof combines a component-localized single-log cover-probability inequality, dual vertex-and-colour layered-gadget pre-embedding, and a product swap-bijection Lovasz Local Lemma."
+license: "Apache-2.0"
+repository-code: "https://github.com/linh-math-proofs/optimal-palette-and-polylog-rainbow-spanning-universality"
+date-released: "2026-12-20"
+doi: "10.5281/zenodo.25432479"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25432479"
+    description: "Zenodo Concept DOI (always resolves to the latest version)"
+keywords:
+  - "mathematics"
+  - "Lean 4"
+  - "Mathlib"
+  - "formal verification"
+  - "random hypergraphs"
+  - "spanning universality"
+  - "rainbow hypergraphs"
+  - "hypergraph transversals"
+  - "1-density"
+  - "Lovasz Local Lemma"

@@ -1,0 +1,110 @@
+\documentclass[11pt]{article}
+
+\usepackage[margin=0.85in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype,amsmath,amssymb,mathtools,booktabs,array,xcolor}
+\usepackage[shortlabels]{enumitem}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning}
+\usepackage[colorlinks=true,linkcolor=blue!45!black,citecolor=green!40!black,urlcolor=blue!45!black,bookmarksnumbered=true,pdftitle={Exact-Palette Rainbow and Transversal Spanning Universality in Random Hypergraphs}]{hyperref}
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{2.5pt}
+\setlist{nosep,leftmargin=1.5em,topsep=2pt,itemsep=1.5pt}
+
+\newcommand{\PP}{\mathbb{P}}
+\newcommand{\cF}{\mathcal{F}}
+\newcommand{\cG}{\mathcal{G}}
+\newcommand{\cI}{\mathcal{I}}
+\newcommand{\cU}{\mathcal{U}}
+\newcommand{\Inj}{\operatorname{Inj}}
+
+\begin{document}
+
+\begin{center}
+  {\large\bfseries Exact-Palette Rainbow and Transversal Spanning Universality in Random Hypergraphs}\\[2pt]
+  {\small Research Overview \quad$\cdot$\quad Companion to \emph{RESEARCH\_NOTE.pdf}}
+\end{center}
+
+\hrule
+\vspace{3pt}
+
+\textbf{Sharpest Results.}
+Fix $k \ge 3$, $\Delta \ge 1$, $\lambda > 0$, $\varepsilon > 0$, and $\delta_0 := \frac{1}{20}\min(\varepsilon, \frac{1}{2\lambda}, \frac{1}{2})$. Write $\cU_n^{(k)}(\Delta, \lambda)$ for all $n$-vertex $k$-graphs $H$ with $\Delta(H) \le \Delta$ and $1$-density $m_1(H) = \max_{F \subseteq H,\, v(F) \ge 2} e(F)/(v(F) - 1) \le \lambda$.
+\begin{itemize}
+  \item \textbf{Theorem~1.1 (Exact-Palette Rainbow Spanning Universality).} Let $G \sim G^{(k)}(n, p(n))$ with $p(n) \ge \min(1, n^{-1/\lambda + \varepsilon})$, with independent labels $U_e \sim \mathrm{Unif}([0, 1])$ inducing $\chi_Q(e) := \lceil Q U_e \rceil$. For all sufficiently large $n$, with probability $\ge 1 - \exp(-\frac{1}{5} n^{8\delta_0})$, simultaneously for every $H \in \cU_n^{(k)}(\Delta, \lambda)$ and \emph{every} integer $Q \ge \max(1, e(H))$ (including $Q = e(H)$), $(G, \chi_Q)$ contains a $\chi_Q$-rainbow spanning copy of $H$. A single $Q$-independent copy $\phi_H(H) \subseteq G$ achieves separation $> 1 / Q_{\min}(H; n, \delta_0)$ (simultaneously $\chi_Q$-rainbow for all $Q \ge Q_{\min}$), while sparse and half-active hypergraphs realize prescribed bijections and arbitrary colour-patterns.
+  \item \textbf{Theorem~1.2 (Transversal and Pattern Universality in Random Collections).} For independent $G_c \sim G^{(k)}(n, p_c)$ ($c \in [Q]$): (a) if $\min_c p_c \ge \min(1, \frac{2}{Q} n^{-1/\lambda + \varepsilon})$, then for all sufficiently large $n$, with probability $\ge 1 - \exp(-\frac{1}{5} n^{8\delta_0})$, simultaneously for all $H \in \cU_n^{(k)}(\Delta, \lambda)$ with $e(H) \le Q$ (uniformly in $Q \ge 1$), $\cG = (G_1, \dots, G_Q)$ contains a spanning transversal copy of $H$, matching the $F^*$-factor bound $p_0 = Q^{-1} n^{-1/\lambda + o(1)}$; (b) for fixed $\alpha, \eta \in (0, 1)$, if $\min_c p_c \ge \min(1, n^{-1/\lambda + \varepsilon})$ and $Q \le \lfloor \exp(n^{14\delta_0}) \rfloor$, then for all sufficiently large $n$, with probability $\ge 1 - \exp(-\frac{1}{k} n^{1 + 16\delta_0})$, simultaneously for every $U_{\mathrm{host}} \subseteq [n]$ ($|U_{\mathrm{host}}| \ge \alpha n$), every $H$ on $\le (1 - \eta)|U_{\mathrm{host}}|$ vertices ($\Delta(H) \le \Delta, m_1(H) \le \lambda$), and every $\pi : E(H) \to [Q]$, $\cG[U_{\mathrm{host}}]$ contains a $\pi$-patterned copy of $H$, matched (when $p_1 = \dots = p_Q = n^{-1/\lambda + \varepsilon}$, $0 < \varepsilon < 1/e^*$) by Harris ceilings at $Q \ge \exp(3 n^{1 + e^*\varepsilon})$ (almost-spanning) and $Q \ge \exp(3(v^*)^2 n^{e^*\varepsilon})$ (spanning), plus $o(n)$-deletion spanning breakdown.
+\end{itemize}
+
+\vspace{2pt}
+\textbf{Regime Summary.}
+\begin{center}
+\vspace{-4pt}
+\renewcommand{\arraystretch}{1.08}
+\footnotesize
+\begin{tabular}{@{} >{\raggedright\arraybackslash}p{4.0cm} >{\raggedright\arraybackslash}p{3.4cm} >{\raggedright\arraybackslash}p{4.0cm} >{\raggedright\arraybackslash}p{4.3cm} @{}}
+\toprule
+\textbf{Universality regime} & \textbf{Density threshold} & \textbf{Palette / collection scope} & \textbf{Sharpness / converse} \\
+\midrule
+Exact-palette rainbow spanning (Thm.~1.1(a)) & $p \ge n^{-1/\lambda + \varepsilon}$ & All $Q \ge \max(1, e(H))$, incl.\ $Q = e(H)$ & Exact zero-surplus palette minimum \\
+$Q$-independent rainbow copy (Thm.~1.1(b)) & $p \ge n^{-1/\lambda + \varepsilon}$ & Single copy for all $Q \ge Q_{\min}(H; n, \delta_0)$ & Sublinear surplus $(1 + o(1)) e(H)$ \\
+Collection spanning transversals (Thm.~1.2(a)) & $p_c \ge \frac{2}{Q} n^{-1/\lambda + \varepsilon}$ & Uniform across all $Q \ge 1$, $e(H) \le Q$ & Sharp $F^*$-factor bound $Q^{-1} n^{-1/\lambda + o(1)}$ \\
+Induced-host arbitrary patterns (Thm.~1.2(b)) & $p_c \ge n^{-1/\lambda + \varepsilon}$ & All $\pi : E(H) \to [Q]$, $Q \le \exp(n^{14\delta_0})$ & Harris ceilings $\exp(3 n^{1 + e^*\varepsilon})$ and $\exp(3(v^*)^2 n^{e^*\varepsilon})$ \\
+\bottomrule
+\end{tabular}
+\vspace{-4pt}
+\end{center}
+
+\vspace{2pt}
+\textbf{Prior Barriers.}
+An earlier companion paper (\href{https://doi.org/10.5281/zenodo.25365181}{doi:10.5281/zenodo.25365181}) reached $p \ge n^{-1/\lambda + \varepsilon}$ for $k \ge 3$ only under $Q \ge 32\Delta 11^{2k}\max(1, e(H))$, using a double-log cover-probability inequality. Three obstacles blocked descending to $Q = e(H)$ and independent collections:
+\begin{enumerate}
+  \item \emph{Pairwise-collision LLL wall:} Enforcing rainbow injectivity via collision bad events in a vertex-only Lu--Sz\'ekely LLL gives a neighbourhood sum scaling as $2\Delta 11^{2k} e(H)/Q$, which exceeds $1$ once $Q / e(H) < 2\Delta 11^{2k}$.
+  \item \emph{Dual exhaustion at $Q = e(H)$:} For a spanning $H$ with $m = e(H) = \Theta(n)$ and $Q = m$, \emph{every} vertex in $[n]$ and \emph{every} colour in $[Q]$ must be used; leaving a single heavy vertex or colour uncovered in Round~1 breaks Round-2 cover bounds.
+  \item \emph{Normalized cover-weight decay:} Because the normalized cover density $\delta_{\mathrm{cov}} := \tau_q(\cF)/(q|V_0|)$ decays polynomially in $n$, container inequalities of Campos--Samotij, Campos--Cheng, and Campos--Morris--Morris--Riordan (building on Park--Pham) incur a $\delta_{\mathrm{cov}}^{-1}$ factor in $p/q$, demanding a polynomial ratio that exceeds the available slack.
+\end{enumerate}
+
+\newpage
+
+\textbf{Key Mechanisms and Proof Architecture.}
+Splitting $G_* = G_1 \sqcup G_2$ (for Theorem~1.1) and working on product spaces of vertex-and-colour injections, the proof integrates three self-contained engines:
+
+\begin{center}
+\begin{tikzpicture}[
+  >=Stealth,
+  box/.style={draw=black!65, rounded corners=4pt, text width=4.65cm, align=flush left, font=\footnotesize, inner sep=6pt},
+  arr/.style={->, thick, black!70}
+]
+  \node[box, fill=blue!6] (b1) {\parbox[t][4.55cm][t]{\linewidth}{\raggedright\textbf{1. Round-1 Dual Pre-Embed}\\[3pt]
+    Embeds $D$-separated $t$-gadgets in $G_1$ via unified layer extension and hybrid Bernoulli domination, absorbing heavy vertices $X_{\mathrm{vert}}$ into embedded $2$-section interiors $\phi_0(W_\bullet)$, and either absorbing heavy colours $X_{\mathrm{col}}$ into gadget images (exact mode) or landing in a reserved strip $(0, \gamma_{\mathrm{res}}]$ (bin mode).}};
+
+  \node[box, fill=teal!6, right=0.55cm of b1] (b2) {\parbox[t][4.55cm][t]{\linewidth}{\raggedright\textbf{2. Product Swap-Bijection LLL}\\[3pt]
+    Samples $(\tilde{\phi}, \sigma)$ uniformly on $\Inj(U, V) \times \Inj(E_{\mathrm{rem}}, P')$. Hard-wires rainbow injectivity into $\sigma$ with zero colour-collision bad events, giving deterministic cover bounds $\tau_{q_{\mathrm{col}}}(\cF) \ge \frac{2}{k}\delta m$ (and $\frac{2}{k}\delta n$ on hosts).}};
+
+  \node[box, fill=orange!8, right=0.55cm of b2] (b3) {\parbox[t][4.55cm][t]{\linewidth}{\raggedright\textbf{3. Single-Log Cover \& Coupling}\\[3pt]
+    Single-branch telescoping recursion proves the $\delta_{\mathrm{cov}}$-free single-log cover inequality ($C_0 = 4{,}500$), beating the union bound over all $H$, $Q$, and patterns. Exact $S_Q$-symmetry coupling on $\widetilde{G} = \bigcup_{c=1}^Q G_c'$ transfers Theorem~1.1(a) to collections.}};
+
+  \draw[arr] (b1) -- (b2);
+  \draw[arr] (b2) -- (b3);
+\end{tikzpicture}
+\end{center}
+
+\smallskip
+\textbf{Centerpiece Inequality and Transversal Reduction.}
+The probabilistic engine (Theorem~2.1) is proved completely from first principles via hard-core calculus, a minimal-residual bijection, zero-drift $\gamma$-thinning, unified cliff switching, a $2$-rule outer tree, and an Abel-summation supermartingale. For any $r$-bounded hypergraph $\cF \subseteq 2^{V_0} \setminus \{\emptyset\}$ with minimal antichain $\cF_0 = \bigsqcup_{\alpha} \cF_{0, \alpha}$ decomposed into $2$-section connected components of maximum active size $N_{\mathrm{cc}} \ge 2$ and rank $r_0 \ge 1$,
+\[
+  p \;\ge\; \min\!\Bigl(5 r_0,\; 4{,}500\,(\ln N_{\mathrm{cc}})\ln(e r_0)\Bigr)\, q
+  \quad \Longrightarrow \quad
+  \PP\bigl(V_p \in \cI(\cF)\bigr) \;\le\; \exp\!\left(-\frac{2 p}{3 q}\,\tau_q(\cF)\right).
+\]
+For random collections $\cG = (G_1, \dots, G_Q)$ with $G_c \supseteq G_c' \sim G^{(k)}(n, p_0)$, forming the union $\widetilde{G} = \bigcup_{c=1}^Q G_c' \sim G^{(k)}(n, 1 - (1 - p_0)^Q)$ and assigning each present edge $e$ a uniformly random active index $\chi(e) \sim \mathrm{Unif}(\{c : e \in E(G_c')\})$ produces an \emph{exact} independent uniform colouring by $S_Q$-symmetry, immediately reducing Theorem~1.2(a) to Theorem~1.1(a). For Theorem~1.2(b), mutual independence of $G_1^*, \dots, G_Q^*$ gives exact product Bernoulli measure $V_{p_*}$ on the $Q$-independent active ground set $E_0 \times \pi(E(H))$ of size $< n^{k + 2}$, allowing a simultaneous union bound up to $Q \le \exp(n^{14\delta_0})$.
+
+\smallskip
+\textbf{Exact Trust Boundary and Scope.}
+\begin{itemize}
+  \item \emph{Self-contained prose proof:} Every lemma and theorem in \emph{RESEARCH\_NOTE.pdf}---including Theorem~2.1, Proposition~3.1 (dual pre-embedding), Propositions~4.1--4.2 (cover-weight bounds), and Theorems~1.1--1.2---is proved completely from first principles on paper, with zero unproved conjectures, zero external container black boxes, and zero computer-assisted steps. No formal mechanical verification is included in this package.
+  \item \emph{Parameter boundaries:} Both main theorems hold for fixed $k \ge 3$, $\Delta \ge 1$, $\lambda > 0$ (including the sub-$1$ regime $\frac{1}{k - 1} \le \lambda < 1$), and polynomial density slack $\varepsilon > 0$.
+\end{itemize}
+
+\end{document}
